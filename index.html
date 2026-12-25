@@ -1,0 +1,1574 @@
+<!DOCTYPE html>
+<html lang="is">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tæknisýn — Rafhönnun & Lýsing</title>
+<link rel="canonical" href="https://tsyn.is/">
+<meta name="description" content="Tæknisýn — rafhönnun, lýsingarhönnun og snjallhúsakerfi. Hönnun sem sameinar fagurfræði og nákvæmni.">
+<link rel="icon" type="image/png" href="myndir/mark-dark.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tæknisýn — Rafhönnun & Lýsing">
+<meta property="og:description" content="Rafhönnun, lýsingarhönnun og snjallhúsakerfi — þar sem tækni og fagurfræði mætast.">
+<meta property="og:image" content="https://tsyn.is/myndir/web/villa-branca.jpg">
+<meta property="og:url" content="https://tsyn.is">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1d1b18">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Tæknisýn",
+  "description": "Rafhönnun, lýsingarhönnun og snjallhúsakerfi",
+  "email": "arnar@tsyn.is",
+  "telephone": "+3548467203",
+  "url": "https://tsyn.is",
+  "image": "https://tsyn.is/myndir/web/villa-branca.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Dyngjugata 18",
+    "postalCode": "210",
+    "addressLocality": "Garðabær",
+    "addressCountry": "IS"
+  },
+  "areaServed": "Ísland"
+}
+</script>
+<style>
+  :root{
+    --ivory:#f7f4ee;
+    --ivory-deep:#efe9df;
+    --paper:#fcfbf8;
+    --charcoal:#1d1b18;
+    --stone:#6d675e;
+    --walnut:#8a6f4d;
+    --walnut-deep:#6e5636;
+    --hairline:#dcd5c9;
+    --maxw:1200px;
+    --serif:"Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+    --sans:"Segoe UI",-apple-system,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  section[id]{scroll-margin-top:64px}
+  body{
+    font-family:var(--sans);color:var(--charcoal);background:var(--ivory);
+    line-height:1.7;font-weight:300;-webkit-font-smoothing:antialiased;
+    font-size:16.5px;
+  }
+  h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--charcoal);letter-spacing:-.01em;line-height:1.12}
+  h2{font-size:clamp(2rem,4vw,3.1rem)}
+  a{color:inherit;text-decoration:none}
+  p{color:var(--stone)}
+  section{padding:110px 0}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+  .kicker{font-family:var(--sans);font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;
+    color:var(--walnut);font-weight:500;margin-bottom:1.4rem;display:flex;align-items:center;gap:16px}
+  .kicker::before{content:"";width:44px;height:1px;background:var(--walnut)}
+  .kicker.center-k{justify-content:center}
+  .kicker.center-k::after{content:"";width:44px;height:1px;background:var(--walnut)}
+  .lead{font-size:1.12rem;max-width:600px;font-weight:300}
+  .center{text-align:center}
+  .center .lead{margin:18px auto 0}
+  .btn{display:inline-block;font-family:var(--sans);font-size:.78rem;letter-spacing:.22em;
+    text-transform:uppercase;font-weight:500;padding:17px 42px;border:1px solid var(--charcoal);
+    color:var(--charcoal);background:transparent;cursor:pointer;transition:all .3s ease}
+  .btn:hover{background:var(--charcoal);color:var(--ivory)}
+  .btn.solid{background:var(--charcoal);color:var(--ivory)}
+  .btn.solid:hover{background:var(--walnut-deep);border-color:var(--walnut-deep)}
+  .btn.onDark{border-color:rgba(247,244,238,.5);color:var(--ivory)}
+  .btn.onDark:hover{background:var(--ivory);color:var(--charcoal);border-color:var(--ivory)}
+  header{position:fixed;top:0;left:0;right:0;z-index:100;transition:all .35s ease;padding:26px 0}
+  header.scrolled{background:rgba(247,244,238,.94);backdrop-filter:blur(10px);
+    padding:14px 0;border-bottom:1px solid var(--hairline)}
+  .nav{display:flex;align-items:center;justify-content:space-between}
+  .logo{font-family:var(--serif);font-size:1.45rem;letter-spacing:.02em;color:var(--ivory);transition:color .35s;
+    display:flex;align-items:center;gap:13px}
+  .logo em{font-style:italic;color:var(--walnut)}
+  header.scrolled .logo{color:var(--charcoal)}
+  .logo .lm{height:36px;width:auto;display:block}
+  .logo .lm-d{display:none}
+  header.scrolled .lm-w{display:none}
+  header.scrolled .lm-d{display:block}
+  .nav-links{display:flex;align-items:center;gap:38px}
+  .nav-links a{font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;font-weight:500;
+    color:rgba(247,244,238,.85);transition:color .3s;position:relative}
+  header.scrolled .nav-links a{color:var(--stone)}
+  .nav-links a:hover{color:var(--walnut)}
+  .lang{background:none;border:1px solid rgba(247,244,238,.4);color:rgba(247,244,238,.85);
+    font-size:.72rem;letter-spacing:.18em;padding:8px 16px;cursor:pointer;transition:all .3s;font-family:var(--sans)}
+  header.scrolled .lang{border-color:var(--hairline);color:var(--stone)}
+  .lang:hover{border-color:var(--walnut);color:var(--walnut)}
+  .burger{display:none;background:none;border:none;cursor:pointer;flex-direction:column;gap:6px;padding:6px;z-index:110}
+  .burger span{width:26px;height:1.5px;background:var(--ivory);display:block;transition:.3s}
+  header.scrolled .burger span{background:var(--charcoal)}
+  .hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;
+    background:#1d1b18;color:var(--ivory);padding:0;overflow:hidden}
+  .hero-media{position:absolute;inset:0;z-index:0}
+  .hero-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+    opacity:0;transition:opacity 1.4s ease}
+  .hero-slide{position:absolute;inset:0;background-size:cover;background-position:center;
+    opacity:0;transition:opacity 3.4s ease-in-out;will-change:opacity,transform}
+  .hero-slide.on{opacity:1}
+  .hero-slide.kb-in{animation:kbIn 15s linear forwards}
+  .hero-slide.kb-out{animation:kbOut 15s linear forwards}
+  @keyframes kbIn{from{transform:scale(1.02)}to{transform:scale(1.12)}}
+  @keyframes kbOut{from{transform:scale(1.12)}to{transform:scale(1.02)}}
+  .hero-media::after{content:"";position:absolute;inset:0;
+    background:linear-gradient(rgba(20,18,15,.52),rgba(20,18,15,.74))}
+  .hero-inner{position:relative;z-index:2;padding-top:140px;padding-bottom:120px}
+  .hero .kicker{color:var(--walnut);margin-bottom:2rem}
+  .hero .kicker::before{background:var(--walnut)}
+  .hero h1{color:var(--ivory);font-size:clamp(2.6rem,6.4vw,5rem);max-width:840px;margin-bottom:2rem}
+  .hero h1 em{font-style:italic;color:#cbb188}
+  .hero p{color:rgba(247,244,238,.75);font-size:1.15rem;max-width:540px;margin-bottom:3rem;font-weight:300}
+  .hero-actions{display:flex;gap:20px;flex-wrap:wrap}
+  .hero-lines{position:absolute;inset:0;z-index:1;opacity:.35;pointer-events:none}
+  .hero-scroll{position:absolute;bottom:34px;left:50%;transform:translateX(-50%);z-index:2;
+    color:rgba(247,244,238,.5);font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;text-align:center}
+  .hero-scroll::after{content:"";display:block;width:1px;height:44px;background:rgba(247,244,238,.4);margin:12px auto 0}
+  .intro{background:var(--paper);border-bottom:1px solid var(--hairline)}
+  .intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:start}
+  .intro h2 em{font-style:italic;color:var(--walnut)}
+  .intro-facts{display:grid;grid-template-columns:1fr 1fr;gap:0;border-left:1px solid var(--hairline)}
+  .fact{padding:26px 34px;border-bottom:1px solid var(--hairline)}
+  .fact:last-child{border-bottom:none;grid-column:1/-1}
+  .fact b{font-family:var(--serif);font-size:2.1rem;font-weight:400;color:var(--charcoal);display:block;line-height:1.1}
+  .fact span{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--stone)}
+  .services .svc{display:grid;grid-template-columns:70px .8fr 1.4fr 210px;gap:40px;align-items:center;
+    padding:52px 0;border-bottom:1px solid var(--hairline)}
+  .services .svc:first-of-type{border-top:1px solid var(--hairline);margin-top:70px}
+  .svc .num{font-family:var(--serif);font-style:italic;font-size:1.1rem;color:var(--walnut)}
+  .svc h3{font-size:clamp(1.45rem,2.4vw,1.9rem)}
+  .svc p{max-width:520px}
+  .svc-mynd{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+  .svc .svc-tags{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px 22px}
+  .svc .svc-tags span{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--walnut-deep)}
+  .systems{background:var(--paper);border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline)}
+  .sys-tabs{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--hairline);margin-top:54px}
+  .sys-tab{font-family:var(--sans);background:none;border:none;cursor:pointer;padding:16px 30px;
+    font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--stone);
+    border-bottom:2px solid transparent;margin-bottom:-1px;transition:.25s}
+  .sys-tab:hover{color:var(--walnut)}
+  .sys-tab.act{color:var(--charcoal);border-bottom-color:var(--walnut)}
+  .sys-panel{display:none;padding-top:46px;grid-template-columns:1.15fr .85fr;gap:64px;align-items:start}
+  .sys-panel.act{display:grid;animation:sysfade .5s ease}
+  @keyframes sysfade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .sys-panel h3{font-size:clamp(1.6rem,2.6vw,2.1rem)}
+  .sys-tag{font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--walnut);
+    margin:10px 0 22px;font-weight:600}
+  .sys-panel p+p{margin-top:14px}
+  .sys-img{border:1px solid var(--hairline);margin-bottom:28px}
+  .sys-img img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+  .sys-side h4{font-family:var(--sans);font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--charcoal);margin-bottom:6px}
+  .sys-side ul{list-style:none;margin-bottom:30px}
+  .sys-side li{font-size:.92rem;color:var(--stone);padding:9px 0;border-bottom:1px solid var(--hairline)}
+  .sys-side li::before{content:"—";color:var(--walnut);margin-right:12px}
+  .work{background:var(--ivory-deep)}
+  .masonry{display:grid;grid-template-columns:repeat(12,1fr);gap:22px;margin-top:70px}
+  .piece{position:relative;overflow:hidden;background:linear-gradient(150deg,#2b2823,#4a4237)}
+  .piece.w7{grid-column:span 7;aspect-ratio:16/10}
+  .piece.w5{grid-column:span 5;aspect-ratio:4/3.42}
+  .piece.w4{grid-column:span 4;aspect-ratio:4/4.4}
+  .piece img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s ease}
+  .piece:hover img{transform:scale(1.04)}
+  .piece .ph{position:absolute;inset:0;display:grid;place-items:center;color:rgba(247,244,238,.55);
+    text-align:center;font-size:.85rem;padding:20px}
+  .piece .ph small{display:block;opacity:.6;font-size:.72rem;margin-top:8px;letter-spacing:.08em}
+  .piece .cap{position:absolute;left:0;right:0;bottom:0;padding:40px 26px 20px;z-index:2;
+    background:linear-gradient(transparent,rgba(24,22,19,.75));color:var(--ivory);
+    display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+  .piece .cap b{font-family:var(--serif);font-weight:400;font-size:1.05rem;letter-spacing:.02em}
+  .piece .cap span{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(247,244,238,.65)}
+  .quotebreak{background:var(--charcoal);color:var(--ivory);text-align:center;padding:130px 0}
+  .quotebreak blockquote{font-family:var(--serif);font-size:clamp(1.5rem,3.4vw,2.5rem);
+    font-style:italic;font-weight:400;max-width:820px;margin:0 auto;line-height:1.4;color:var(--ivory)}
+  .quotebreak blockquote em{color:#cbb188}
+  .quotebreak cite{display:block;margin-top:34px;font-style:normal;font-family:var(--sans);
+    font-size:.74rem;letter-spacing:.3em;text-transform:uppercase;color:rgba(247,244,238,.55)}
+  .about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:90px;align-items:center}
+  .portrait-frame{position:relative}
+  .portrait{aspect-ratio:3/4;background:linear-gradient(160deg,#35312a,#211e1a);overflow:hidden;
+    display:grid;place-items:center;color:rgba(247,244,238,.5);text-align:center;padding:24px;font-size:.85rem}
+  .portrait img{width:100%;height:100%;object-fit:cover}
+  .portrait-frame::after{content:"";position:absolute;top:22px;left:22px;right:-22px;bottom:-22px;
+    border:1px solid var(--walnut);z-index:-1}
+  .about-grid h2 em{font-style:italic;color:var(--walnut)}
+  .about-grid .lead{margin-top:22px}
+  .about-grid p+p{margin-top:16px}
+  .creds{margin-top:36px;border-top:1px solid var(--hairline)}
+  .cred{display:flex;justify-content:space-between;gap:20px;padding:14px 2px;border-bottom:1px solid var(--hairline);
+    font-size:.82rem}
+  .cred b{font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--charcoal);font-size:.76rem}
+  .cred span{color:var(--stone)}
+  .offer{background:var(--paper);border-top:1px solid var(--hairline)}
+  .offer-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:90px;margin-top:0;align-items:start}
+  .offer-left{position:sticky;top:120px}
+  .offer-left h2 em{font-style:italic;color:var(--walnut)}
+  .offer-left .lead{margin-top:20px}
+  .offer-left .contact-mini{margin-top:44px;padding-top:30px;border-top:1px solid var(--hairline);font-size:.9rem}
+  .offer-left .contact-mini a{display:block;color:var(--charcoal);margin-bottom:6px;transition:color .3s}
+  .offer-left .contact-mini a:hover{color:var(--walnut)}
+  .fgrid{display:grid;grid-template-columns:1fr 1fr;gap:34px 30px}
+  .fld{display:flex;flex-direction:column;gap:8px}
+  .fld.full{grid-column:1/-1}
+  .fld label{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:var(--charcoal)}
+  .fld .rq{color:var(--walnut)}
+  input,select,textarea{font-family:var(--sans);font-weight:300;font-size:1rem;color:var(--charcoal);
+    background:transparent;border:none;border-bottom:1px solid var(--hairline);padding:10px 2px;
+    border-radius:0;width:100%;transition:border-color .3s;-webkit-appearance:none;appearance:none}
+  select{cursor:pointer;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'><path d='M1 1l4 4 4-4' stroke='%236d675e' fill='none'/></svg>");
+    background-repeat:no-repeat;background-position:right 4px center}
+  input::placeholder,textarea::placeholder{color:#b3ab9e}
+  input:focus,select:focus,textarea:focus{outline:none;border-bottom-color:var(--walnut)}
+  textarea{resize:vertical;min-height:90px;line-height:1.6}
+  .checkrow{display:grid;grid-template-columns:1fr 1fr;gap:14px 26px;padding-top:4px}
+  .chk{display:flex;align-items:center;gap:12px;cursor:pointer;font-size:.92rem;color:var(--stone);
+    user-select:none;transition:color .2s}
+  .chk:hover{color:var(--charcoal)}
+  .chk input{appearance:auto;-webkit-appearance:auto;width:19px;height:19px;flex:0 0 auto;
+    accent-color:var(--walnut-deep);border:none;padding:0;margin:0;cursor:pointer}
+  .chk input:checked+span{color:var(--charcoal);font-weight:500}
+  .submit-row{margin-top:46px;display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+  .form-note{font-size:.78rem;color:#a49b8c;max-width:340px;line-height:1.5}
+  .sys-side{border:1px solid var(--hairline);background:var(--ivory);padding:30px 30px 28px}
+  .sys-side .sys-img{margin:-31px -31px 28px;border:none;border-bottom:1px solid var(--hairline)}
+  .sys-side h4{display:flex;align-items:center;gap:14px;margin-bottom:10px}
+  .sys-side h4::after{content:"";flex:1;height:1px;background:var(--hairline)}
+  .sys-side ul{margin-bottom:26px}
+  .sys-side li{border-bottom:none;padding:7px 0 7px 26px;position:relative}
+  .sys-side li::before{content:"";position:absolute;left:3px;top:50%;width:7px;height:7px;
+    border:1px solid var(--walnut);background:none;margin:0;transform:translateY(-50%) rotate(45deg)}
+  .sys-link{display:inline-flex;align-items:center;gap:8px;font-size:.72rem;letter-spacing:.22em;
+    text-transform:uppercase;font-weight:600;color:var(--walnut-deep);
+    border-bottom:1px solid var(--walnut);padding-bottom:4px;transition:.25s}
+  .sys-link:hover{color:var(--charcoal);border-color:var(--charcoal)}
+  .sys-products{margin-top:30px}
+  .sys-products h4{font-family:var(--sans);font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--charcoal);margin-bottom:6px;display:flex;align-items:center;gap:14px}
+  .sys-products h4::after{content:"";flex:1;height:1px;background:var(--hairline)}
+  .sp{display:grid;grid-template-columns:150px 1fr;gap:18px;padding:11px 2px;
+    border-bottom:1px solid var(--hairline);font-size:.92rem;align-items:baseline}
+  .sp b{font-weight:600;color:var(--charcoal);font-size:.85rem;letter-spacing:.03em}
+  .sp span{color:var(--stone)}
+  .sys-media{grid-column:1/-1;display:grid;grid-template-columns:2fr 1fr;gap:22px;margin-top:38px}
+  .sys-media.two-vids{grid-template-columns:1fr 1fr}
+  .sys-video{position:relative;aspect-ratio:16/9;background:#000;border:1px solid var(--hairline)}
+  .sys-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .sm-cap{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--stone);margin-top:10px}
+  .yt-fallback{position:absolute;inset:0;display:block;cursor:pointer}
+  .yt-fallback img{width:100%;height:100%;object-fit:cover;display:block}
+  .yt-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+    width:68px;height:48px;background:rgba(20,18,15,.85);color:#fff;
+    display:grid;place-items:center;font-size:1.15rem;border-radius:10px;transition:background .25s}
+  .yt-fallback:hover .yt-play{background:#c00}
+  .yt-note{position:absolute;left:0;right:0;bottom:0;padding:8px 12px;font-size:.68rem;
+    letter-spacing:.12em;text-transform:uppercase;color:rgba(247,244,238,.85);
+    background:linear-gradient(transparent,rgba(20,18,15,.8));text-align:center}
+  .sm-imgs{display:grid;grid-template-rows:1fr 1fr;gap:22px}
+  .sm-imgs img{width:100%;height:100%;object-fit:cover;display:block;border:1px solid var(--hairline)}
+  .ljos{background:#141310;color:var(--ivory);transition:background .9s ease,color .9s ease}
+  .ljos-grid{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}
+  .ljos h2{color:inherit;transition:none}
+  .ljos h2 em{color:#cbb188;transition:color .9s ease}
+  .ljos .kicker{color:#cbb188;transition:color .9s ease}
+  .ljos .lead{color:rgba(247,244,238,.72);margin-top:22px;transition:color .9s ease}
+  .ljos-mynd{position:relative;aspect-ratio:4/5;overflow:hidden;margin:0;background:#141310}
+  .ljos-mynd img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .ljos-mynd .on{opacity:0;transition:opacity .7s ease}
+  .ljos-mynd figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 22px 18px;font-size:.72rem;
+    letter-spacing:.18em;text-transform:uppercase;color:var(--ivory);
+    background:linear-gradient(transparent,rgba(20,18,15,.75))}
+  .rofi{margin-top:44px;display:inline-flex;align-items:center;gap:24px;background:none;border:0;padding:0;
+    color:inherit;font-family:var(--sans);cursor:pointer;text-align:left}
+  .rofi-plata{width:92px;height:92px;flex:none;border-radius:6px;display:grid;place-items:center;
+    background:linear-gradient(150deg,#35312a,#24211c);border:1px solid rgba(247,244,238,.2);
+    box-shadow:0 10px 26px rgba(0,0,0,.35);transition:background .5s,border-color .5s,transform .12s}
+  .rofi:active .rofi-plata{transform:scale(.96)}
+  .rofi:focus-visible{outline:2px solid #cbb188;outline-offset:10px}
+  .rofi-ljos{width:10px;height:10px;border-radius:50%;background:#cbb188;opacity:.55;
+    transition:opacity .5s,background .5s,box-shadow .5s}
+  .rofi-texti{font-size:.8rem;letter-spacing:.22em;text-transform:uppercase}
+  .rofi .t-a{display:none}
+  .ljos.kveikt{background:#f6ecd9;color:var(--charcoal)}
+  .ljos.kveikt h2 em,.ljos.kveikt .kicker{color:var(--walnut-deep)}
+  .ljos.kveikt .lead{color:#5d5548}
+  .ljos.kveikt .on{opacity:1}
+  .ljos.kveikt .rofi-plata{background:linear-gradient(150deg,#fffdf8,#f1e8d8);border-color:#d9c9ab;
+    box-shadow:0 10px 26px rgba(110,86,54,.2)}
+  .ljos.kveikt .rofi-ljos{opacity:1;background:#e2a33c;box-shadow:0 0 14px 4px rgba(226,163,60,.55)}
+  .ljos.kveikt .t-a{display:inline}.ljos.kveikt .t-af{display:none}
+  @media(prefers-reduced-motion:reduce){.ljos,.ljos *{transition:none!important}}
+  .process{background:var(--paper);border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline)}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:40px;margin-top:64px}
+  .step{position:relative;border-top:1px solid var(--hairline);padding-top:24px}
+  .step::before{content:"";position:absolute;top:-1px;left:0;width:40px;height:2px;background:var(--walnut)}
+  .step .num{font-family:var(--serif);font-style:italic;color:var(--walnut);font-size:1rem;margin-bottom:10px}
+  .step h3{font-size:1.2rem;margin-bottom:8px}
+  .step p{font-size:.92rem}
+  .faq-sec{background:var(--ivory-deep)}
+  .faq{max-width:820px;margin:46px auto 0}
+  .faq details{border-bottom:1px solid var(--hairline)}
+  .faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;
+    align-items:center;gap:20px;padding:22px 2px;font-family:var(--serif);font-size:1.15rem;color:var(--charcoal)}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";font-family:var(--sans);color:var(--walnut);font-size:1.5rem;
+    font-weight:300;flex:0 0 auto;transition:transform .3s}
+  .faq details[open] summary::after{transform:rotate(45deg)}
+  .faq details p{padding:0 2px 24px;max-width:680px}
+  .piece{cursor:zoom-in}
+  .lb{position:fixed;inset:0;z-index:300;background:rgba(16,14,12,.96);
+    display:flex;align-items:center;justify-content:center}
+  .lb[hidden]{display:none}
+  .lb img{max-width:88vw;max-height:80vh;object-fit:contain;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+  .lb button{position:absolute;background:none;border:none;color:rgba(247,244,238,.75);
+    cursor:pointer;font-family:var(--serif);transition:color .2s;line-height:1}
+  .lb button:hover{color:var(--ivory)}
+  .lb-x{top:22px;right:30px;font-size:2.4rem}
+  .lb-p,.lb-n{top:50%;transform:translateY(-50%);font-size:3.4rem;padding:20px}
+  .lb-p{left:14px}.lb-n{right:14px}
+  .lb-cap{position:absolute;bottom:24px;left:0;right:0;text-align:center;color:var(--ivory);
+    font-family:var(--serif);font-size:1.05rem;display:flex;justify-content:center;gap:18px;align-items:baseline}
+  .lb-cap #lbCount{font-family:var(--sans);font-size:.72rem;letter-spacing:.2em;color:rgba(247,244,238,.6)}
+  body.lb-open{overflow:hidden}
+  .rv{opacity:0;transform:translateY(26px);
+    transition:opacity .9s cubic-bezier(.2,.6,.2,1),transform .9s cubic-bezier(.2,.6,.2,1)}
+  .rv.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+  .form-ok{margin-top:24px;color:#cbb188;font-weight:600}
+  .form-fail{margin-top:24px;padding:20px 24px;border:1px solid var(--hairline);background:var(--paper)}
+  .form-fail p{margin-bottom:14px;font-size:.92rem}
+  .cta-float{position:fixed;right:26px;bottom:26px;z-index:150;
+    background:var(--walnut-deep);color:var(--ivory);padding:15px 30px;
+    font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;
+    box-shadow:0 10px 34px rgba(0,0,0,.28);opacity:0;transform:translateY(18px);
+    pointer-events:none;transition:opacity .45s ease,transform .45s ease,background .3s}
+  .cta-float.vis{opacity:1;transform:none;pointer-events:auto}
+  .cta-float:hover{background:var(--charcoal)}
+  @media(max-width:560px){.cta-float{right:16px;bottom:16px;padding:13px 22px}}
+  .calc-sec{background:var(--paper);border-top:1px solid var(--hairline)}
+  .calc-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:70px;margin-top:56px;align-items:start}
+  .calc-form .fld{margin-bottom:30px}
+  .calc-checks{display:flex;flex-direction:column;gap:14px;margin-top:6px}
+  .calc-included{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--walnut-deep);
+    font-weight:600;margin-bottom:26px}
+  .calc-result{border:1px solid var(--hairline);background:var(--ivory);padding:34px}
+  .cr-row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;
+    padding:11px 0;border-bottom:1px solid var(--hairline);font-size:.95rem;color:var(--stone)}
+  .cr-row[hidden]{display:none}
+  .cr-row b{font-weight:500;color:var(--charcoal);white-space:nowrap}
+  .cr-row.cr-total{border-bottom:none;padding-top:18px}
+  .cr-row.cr-total span{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--charcoal)}
+  .cr-row.cr-total b{font-family:var(--serif);font-size:1.7rem;font-weight:400;color:var(--walnut-deep)}
+  .calc-ein-note{margin-top:16px;padding:14px 18px;border-left:2px solid var(--walnut);
+    background:var(--paper);font-size:.88rem;color:var(--stone)}
+  .calc-disclaimer{margin-top:18px;font-size:.78rem;color:#a49b8c;line-height:1.5}
+  .calc-result .btn{margin-top:24px;width:100%;text-align:center}
+  footer{background:var(--charcoal);color:rgba(247,244,238,.6);padding:80px 0 36px}
+  .fgrid-foot{display:grid;grid-template-columns:2fr 1fr 1fr;gap:50px;margin-bottom:60px}
+  footer .logo{font-size:1.6rem}
+  footer p{color:rgba(247,244,238,.5);max-width:300px;margin-top:16px;font-size:.92rem}
+  footer h4{font-family:var(--sans);font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;
+    color:var(--ivory);font-weight:500;margin-bottom:20px}
+  footer a{display:block;color:rgba(247,244,238,.6);margin-bottom:10px;font-size:.92rem;transition:color .3s}
+  footer a:hover{color:#cbb188}
+  .foot-bottom{border-top:1px solid rgba(247,244,238,.12);padding-top:26px;display:flex;
+    justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.78rem;letter-spacing:.06em;
+    color:rgba(247,244,238,.4)}
+  @media(max-width:920px){
+    section{padding:80px 0}
+    .intro-grid,.about-grid,.offer-grid,.fgrid-foot{grid-template-columns:1fr;gap:50px}
+    .sys-panel{grid-template-columns:1fr;gap:36px}
+    .sys-tab{padding:14px 18px}
+    .sys-media,.sys-media.two-vids{grid-template-columns:1fr}
+    .calc-grid{grid-template-columns:1fr;gap:44px}
+    .sm-imgs{grid-template-rows:none;grid-template-columns:1fr 1fr}
+    .sp{grid-template-columns:120px 1fr}
+    .steps{grid-template-columns:1fr 1fr}
+    .offer-left{position:static}
+    .services .svc{grid-template-columns:60px 1fr;gap:18px}
+    .services .svc>div:not(.num),.services .svc-mynd{grid-column:2}
+    .services .svc-mynd{max-width:260px}
+    .ljos-grid{grid-template-columns:1fr;gap:48px}
+    .masonry{grid-template-columns:1fr 1fr;gap:16px}
+    .piece.w7,.piece.w5,.piece.w4{grid-column:span 1;aspect-ratio:4/3}
+    .nav-links{display:none;position:fixed;inset:0;background:var(--charcoal);
+      flex-direction:column;justify-content:center;gap:34px;z-index:105}
+    .nav-links.open{display:flex}
+    .nav-links.open a{color:var(--ivory);font-size:1rem}
+    .burger{display:flex}
+    .portrait-frame::after{display:none}
+  }
+  @media(max-width:560px){
+    .masonry{grid-template-columns:1fr}
+    .fgrid,.checkrow{grid-template-columns:1fr}
+    .hero h1{font-size:2.4rem}
+    .steps{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<header id="hdr">
+  <div class="wrap nav">
+    <a href="#top" class="logo">
+      <img src="myndir/mark-white.png" class="lm lm-w" alt="">
+      <img src="myndir/mark-dark.png" class="lm lm-d" alt="">
+      Tæknisýn
+    </a>
+    <nav class="nav-links" id="navlinks">
+      <a href="#services" data-i18n="nav_services">Þjónusta</a>
+      <a href="#systems" data-i18n="nav_systems">Kerfin</a>
+      <a href="#work" data-i18n="nav_work">Verkefni</a>
+      <a href="#about" data-i18n="nav_about">Um mig</a>
+      <a href="#offer" data-i18n="nav_offer">Tilboð</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:16px">
+      <button class="lang" id="langBtn" onclick="toggleLang()" aria-label="Skipta um tungumál / Switch language">EN</button>
+      <button class="burger" aria-label="Valmynd" onclick="document.getElementById('navlinks').classList.toggle('open')">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<section class="hero" id="top">
+  <div class="hero-media">
+    <div class="hero-slide" style="background-image:url('myndir/web/villa-branca.jpg')"></div>
+    <div class="hero-slide" style="background-image:url('myndir/web/thingvellir-sumarhus.jpg')"></div>
+    <div class="hero-slide" style="background-image:url('myndir/web/kinnargata.jpg')"></div>
+    <div class="hero-slide" style="background-image:url('myndir/web/hofdabakki.jpg')"></div>
+    <video id="heroVideo" autoplay muted loop playsinline preload="auto">
+    </video>
+  </div>
+  <svg class="hero-lines" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" fill="none">
+    <path d="M0 700 L500 700 L500 330 L980 330 L980 560 L1440 560" stroke="rgba(203,177,136,.28)" stroke-width="1"/>
+    <path d="M200 900 L200 480 L720 480 L720 120 L1200 120" stroke="rgba(247,244,238,.10)" stroke-width="1"/>
+    <circle cx="500" cy="330" r="3.5" fill="rgba(203,177,136,.5)"/>
+    <circle cx="980" cy="560" r="3.5" fill="rgba(203,177,136,.5)"/>
+    <circle cx="720" cy="120" r="3" fill="rgba(247,244,238,.25)"/>
+  </svg>
+  <div class="wrap hero-inner">
+    <div class="kicker" data-i18n="hero_kicker">Rafhönnun · Lýsing · Snjallhús</div>
+    <h1 data-i18n="hero_title">Hönnun þar sem <em>tækni</em> og fagurfræði mætast</h1>
+    <p data-i18n="hero_text">Tæknisýn hannar raflagnir, lýsingu og snjallhúsakerfi fyrir vandaðar byggingar — í nánu samstarfi við arkitekta, hönnuði og húseigendur.</p>
+    <div class="hero-actions">
+      <a href="#offer" class="btn onDark" data-i18n="hero_btn1">Óska eftir tilboði</a>
+      <a href="#work" class="btn onDark" data-i18n="hero_btn2">Skoða verkefni</a>
+    </div>
+  </div>
+  <div class="hero-scroll" data-i18n="hero_scroll">Skruna</div>
+</section>
+<section class="intro">
+  <div class="wrap intro-grid">
+    <div>
+      <div class="kicker" data-i18n="intro_kicker">Stofan</div>
+      <h2 data-i18n="intro_title">Nákvæmni í hverju smáatriði — <em>frá fyrstu línu</em></h2>
+      <p class="lead" style="margin-top:22px" data-i18n="intro_text">Góð rafhönnun sést ekki — hún finnst. Rétt lýsing á réttum stað, tækni sem hverfur inn í arkitektúrinn og teikningar sem framkvæmdaaðilar treysta fullkomlega.</p>
+    </div>
+    <div class="intro-facts">
+      <div class="fact"><b>BIM</b><span data-i18n="fact2">Revit hönnun</span></div>
+      <div class="fact"><b>100+</b><span data-i18n="fact3">verkefni</span></div>
+      <div class="fact"><b>Loxone</b><span data-i18n="fact4">snjallhús</span></div>
+    </div>
+  </div>
+</section>
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="kicker" data-i18n="serv_kicker">Þjónusta</div>
+    <h2 data-i18n="serv_title">Þrjú svið, <em>ein heildarsýn</em></h2>
+    <div class="svc">
+      <div class="num">— 01</div>
+      <h3 data-i18n="s1_t">Rafhönnun</h3>
+      <div>
+        <p data-i18n="s1_p">Heildstæð hönnun raflagna í BIM/Revit — grunnmyndir, töfluteikningar og einlínumyndir sem standast kröfur og skila sér hnökralaust á framkvæmdastig.</p>
+        <div class="svc-tags">
+          <span data-i18n="s1_t1">Grunnmyndir</span>
+          <span data-i18n="s1_t2">Töfluteikningar</span>
+          <span data-i18n="s1_t3">Magntölur</span>
+        </div>
+      </div>
+      <img class="svc-mynd" src="myndir/web/svc-rafhonnun.jpg" alt="Rafmagnstafla í sumarhúsi" loading="lazy">
+    </div>
+    <div class="svc">
+      <div class="num">— 02</div>
+      <h3 data-i18n="s2_t">Lýsingarhönnun</h3>
+      <div>
+        <p data-i18n="s2_p">Lýsing er arkitektúr. Ég hanna lýsingu sem dregur fram rými, efni og andrúmsloft — studda ljósaútreikningum og vönduðu vali á búnaði.</p>
+        <div class="svc-tags">
+          <span data-i18n="s2_t1">Lýsingarplön</span>
+          <span data-i18n="s2_t2">Ljósaútreikningar</span>
+          <span data-i18n="s2_t3">Val á búnaði</span>
+        </div>
+      </div>
+      <img class="svc-mynd" src="myndir/web/svc-lysing.jpg" alt="Vegglampi á viðarvegg" loading="lazy">
+    </div>
+    <div class="svc">
+      <div class="num">— 03</div>
+      <h3 data-i18n="s3_t">Snjallhús</h3>
+      <div>
+        <p data-i18n="s3_p">Tækni sem hverfur inn í heimilið. Lýsing, hiti, skygging og öryggi í einu samræmdu kerfi — Loxone, ABB free@home, KNX, Basalte eða Plejd, allt eftir verkefninu.</p>
+        <div class="svc-tags">
+          <span data-i18n="s3_t1">Loxone</span>
+          <span data-i18n="s3_t2">ABB free@home</span>
+          <span data-i18n="s3_t3">KNX</span>
+          <span data-i18n="s3_t4">Basalte</span>
+          <span data-i18n="s3_t5">Plejd</span>
+        </div>
+      </div>
+      <img class="svc-mynd" src="myndir/web/svc-snjallhus.jpg" alt="Stofa með stýrðri lýsingu, Hraunhólar" loading="lazy">
+    </div>
+  </div>
+</section>
+<section class="systems" id="systems">
+  <div class="wrap">
+    <div class="kicker" data-i18n="sys_kicker">Snjallhúsakerfi</div>
+    <h2 data-i18n="sys_title">Kerfin sem ég <em>vinn með</em></h2>
+    <p class="lead" style="margin-top:20px" data-i18n="sys_lead">Ekkert eitt kerfi hentar öllum verkefnum. Ég vinn með fimm af þeim bestu — smelltu á kerfin til að fræðast um styrkleika hvers og eins.</p>
+    <div class="sys-tabs" role="tablist">
+      <button class="sys-tab act" onclick="showSys(0,this)">Loxone</button>
+      <button class="sys-tab" onclick="showSys(1,this)">ABB free@home</button>
+      <button class="sys-tab" onclick="showSys(2,this)">KNX</button>
+      <button class="sys-tab" onclick="showSys(3,this)">Basalte</button>
+      <button class="sys-tab" onclick="showSys(4,this)">Plejd</button>
+    </div>
+    <div class="sys-panel act">
+      <div>
+        <h3>Loxone</h3>
+        <div class="sys-tag" data-i18n="sys1_tag">Eitt kerfi fyrir allt</div>
+        <p data-i18n="sys1_p1">Loxone er heildstætt snjallhúsakerfi sem stýrir lýsingu, hita, skyggingu, öryggi og hljóðkerfi frá einum miðpunkti — Miniserver. Kerfið keyrir alfarið heima hjá þér, án skýjaþjónustu og án mánaðargjalda, og sjálfvirknin sér um heimilið án þess að þú þurfir að hugsa um það.</p>
+        <p data-i18n="sys1_p2">Kerfið vex með heimilinu: hægt er að byrja með lýsingu og bæta síðar við hita, skyggingu, öryggi, hljóðkerfi og orkustýringu — allt í sama appi. Miniserver tengist hundruðum tegunda jaðarbúnaðar, frá Touch rofum og hitaskynjurum að orkumælum og myndavélum.</p>
+        <p data-i18n="sys1_p3">Ég hanna Loxone kerfi frá grunni — raflagnir, búnaðarval og virknilýsingu — og skila fullbúnum hönnunargögnum til uppsetningaraðila.</p>
+        <div class="sys-products">
+          <h4 data-i18n="sys_products">Helstu vörur & einingar</h4>
+          <div class="sp"><b>Miniserver</b><span data-i18n="sys1_pr1">Heilinn í kerfinu — keyrir alla sjálfvirkni</span></div>
+          <div class="sp"><b>Touch Pure</b><span data-i18n="sys1_pr2">Snertirofar úr gleri</span></div>
+          <div class="sp"><b>Tree & Air</b><span data-i18n="sys1_pr3">Þráðbundnar og þráðlausar lagnir</span></div>
+          <div class="sp"><b>Audioserver</b><span data-i18n="sys1_pr4">Multiroom hljóðkerfi</span></div>
+        </div>
+      </div>
+      <div class="sys-side">
+        <div class="sys-img"><img src="myndir/web/sys-loxone.jpg" alt="Loxone snjallhús" loading="lazy"></div>
+        <h4 data-i18n="sys_feat">Helstu eiginleikar</h4>
+        <ul>
+          <li data-i18n="sys1_f1">Lýsing, hiti, skygging, öryggi og hljóð í einu kerfi</li>
+          <li data-i18n="sys1_f2">Engin mánaðargjöld — allt keyrir heima</li>
+          <li data-i18n="sys1_f3">Þráðbundið (Tree) og þráðlaust (Air)</li>
+          <li data-i18n="sys1_f4">Öflug sjálfvirkni og orkustýring</li>
+        </ul>
+        <h4 data-i18n="sys_fit">Hentar sérstaklega</h4>
+        <ul>
+          <li data-i18n="sys1_s1">Nýbyggingar og stærri endurbætur</li>
+          <li data-i18n="sys1_s2">Heimili sem vilja fulla sjálfvirkni</li>
+          <li data-i18n="sys1_s3">Sumarhús með fjarvöktun og fjarstýringu</li>
+        </ul>
+        <a class="sys-link" href="https://www.loxone.com" target="_blank" rel="noopener">loxone.com ↗</a>
+      </div>
+      <div class="sys-media">
+        <div>
+          <div class="sys-video"><iframe src="https://www.youtube-nocookie.com/embed/XIg2bG8G1vk" title="Loxone Smart Home" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="sm-cap" data-i18n="sys1_vid">Opinbert kynningarmyndband frá Loxone</div>
+        </div>
+        <div class="sm-imgs">
+          <img src="myndir/web/sys-loxone2.jpg" alt="Loxone vörur" loading="lazy">
+          <img src="myndir/web/lb/thingvellir-sumarhus-2.jpg" alt="Loxone verkefni Tæknisýnar" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="sys-panel">
+      <div>
+        <h3>ABB free@home</h3>
+        <div class="sys-tag" data-i18n="sys2_tag">ABB / Busch-Jaeger · Einfalt og áreiðanlegt</div>
+        <p data-i18n="sys2_p1">free@home frá ABB stýrir lýsingu, skyggingu, hita og dyrasíma á einfaldan og áreiðanlegan hátt. Kerfið notar fallega Busch-Jaeger rofa, er fljótlegt í uppsetningu og einfalt í daglegri notkun — og tengist snjallbúnaði á borð við Philips Hue, Sonos og raddstýringar.</p>
+        <p data-i18n="sys2_p2">Kerfið er hannað fyrir venjulegar raflagnir og hentar því jafn vel í nýbyggingar og eldri hús. Öllu má stýra í appi, með rofum eða sjálfvirkt eftir tíma og birtu — og dyrasímalausn ABB-Welcome fellur beint inn í sama app.</p>
+        <p data-i18n="sys2_p3">Frábær kostur þegar óskað er eftir traustu kerfi frá einum stærsta rafbúnaðarframleiðanda heims — án flókinnar forritunar.</p>
+        <div class="sys-products">
+          <h4 data-i18n="sys_products">Helstu vörur & einingar</h4>
+          <div class="sp"><b>SmartTouch</b><span data-i18n="sys2_pr1">7 tommu stjórnskjár á vegg</span></div>
+          <div class="sp"><b>Busch-Jaeger rofar</b><span data-i18n="sys2_pr2">Fjöldi lína og áferða</span></div>
+          <div class="sp"><b>free@home app</b><span data-i18n="sys2_pr3">Stjórn og uppsetning í símanum</span></div>
+          <div class="sp"><b>ABB-Welcome</b><span data-i18n="sys2_pr4">Dyrasímakerfi í sama appi</span></div>
+        </div>
+      </div>
+      <div class="sys-side">
+        <div class="sys-img"><img src="myndir/web/sys-freeathome.jpg" alt="ABB free@home" loading="lazy"></div>
+        <h4 data-i18n="sys_feat">Helstu eiginleikar</h4>
+        <ul>
+          <li data-i18n="sys2_f1">Lýsing, skygging, hiti og dyrasími</li>
+          <li data-i18n="sys2_f2">Fallegir Busch-Jaeger rofar</li>
+          <li data-i18n="sys2_f3">Þráðbundið eða þráðlaust — hentar í endurbætur</li>
+          <li data-i18n="sys2_f4">Tengist Philips Hue, Sonos, Google og Alexa</li>
+        </ul>
+        <h4 data-i18n="sys_fit">Hentar sérstaklega</h4>
+        <ul>
+          <li data-i18n="sys2_s1">Íbúðir og fjölbýlishús</li>
+          <li data-i18n="sys2_s2">Endurbætur án mikils rasks</li>
+          <li data-i18n="sys2_s3">Þá sem vilja einfalt og traust kerfi</li>
+        </ul>
+        <a class="sys-link" href="https://www.busch-jaeger.de" target="_blank" rel="noopener">busch-jaeger.de ↗</a>
+      </div>
+      <div class="sys-media">
+        <div>
+          <div class="sys-video"><iframe src="https://www.youtube-nocookie.com/embed/8Hs9vPnQxxs" title="Busch-free@home" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="sm-cap" data-i18n="sys2_vid">Opinbert kynningarmyndband frá Busch-Jaeger</div>
+        </div>
+        <div class="sm-imgs">
+          <img src="myndir/web/sys-freeathome.jpg" alt="ABB free@home" loading="lazy">
+          <img src="myndir/web/lb/hraunholar-2.jpg" alt="Verkefni Tæknisýnar" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="sys-panel">
+      <div>
+        <h3>KNX</h3>
+        <div class="sys-tag" data-i18n="sys4_tag">Alþjóðlegur staðall · Framtíðaröryggi</div>
+        <p data-i18n="sys4_p1">KNX er alþjóðlegur opinn staðall fyrir byggingasjálfvirkni sem hefur verið í notkun í yfir 30 ár. Yfir 500 framleiðendur um allan heim framleiða KNX-vottaðan búnað sem vinnur saman — rofar, skynjarar, dimmar og stýringar — þannig að þú ert aldrei bundinn einum framleiðanda.</p>
+        <p data-i18n="sys4_p2">Kerfið byggir á þráðbundnu bus-neti sem er lagt með raflögnunum og er þekkt fyrir einstakan áreiðanleika. KNX er jafn algengt í stórum atvinnubyggingum og í vönduðustu einbýlishúsum — og hágæða búnaður á borð við Basalte byggir einmitt á KNX.</p>
+        <p data-i18n="sys4_p3">KNX kerfi eru forrituð í ETS af vottuðum aðila og geta þjónað byggingu í áratugi.</p>
+        <div class="sys-products">
+          <h4 data-i18n="sys_products">Helstu vörur & einingar</h4>
+          <div class="sp"><b>Bus-lögn</b><span data-i18n="sys4_pr1">Burðarás kerfisins, lögð með raflögnunum</span></div>
+          <div class="sp"><b>Skynjarar & rofar</b><span data-i18n="sys4_pr2">Frá yfir 500 framleiðendum</span></div>
+          <div class="sp"><b>Liðar (actuators)</b><span data-i18n="sys4_pr3">Stýra ljósum, hita og gluggatjöldum úr töflu</span></div>
+          <div class="sp"><b>ETS</b><span data-i18n="sys4_pr4">Forritunarumhverfi vottaðra aðila</span></div>
+        </div>
+      </div>
+      <div class="sys-side">
+        <div class="sys-img"><img src="myndir/web/sys-knx.jpg" alt="KNX búnaður" loading="lazy"></div>
+        <h4 data-i18n="sys_feat">Helstu eiginleikar</h4>
+        <ul>
+          <li data-i18n="sys4_f1">Opinn staðall — yfir 500 framleiðendur</li>
+          <li data-i18n="sys4_f2">Lýsing, skygging, hiti og loftræsting</li>
+          <li data-i18n="sys4_f3">Einstakur áreiðanleiki og ending</li>
+          <li data-i18n="sys4_f4">Óháð einstökum framleiðanda — framtíðaröruggt</li>
+        </ul>
+        <h4 data-i18n="sys_fit">Hentar sérstaklega</h4>
+        <ul>
+          <li data-i18n="sys4_s1">Stærri byggingar og atvinnuhúsnæði</li>
+          <li data-i18n="sys4_s2">Glæsihús með hágæða búnaði</li>
+          <li data-i18n="sys4_s3">Verkefni sem eiga að endast áratugi</li>
+        </ul>
+        <a class="sys-link" href="https://www.knx.org" target="_blank" rel="noopener">knx.org ↗</a>
+      </div>
+      <div class="sys-media">
+        <div>
+          <div class="sys-video"><iframe src="https://www.youtube-nocookie.com/embed/N7kNM3E8P28" title="KNX" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="sm-cap" data-i18n="sys4_vid">Opinbert myndband frá KNX Association</div>
+        </div>
+        <div class="sm-imgs">
+          <img src="myndir/web/sys-knx1.jpg" alt="KNX búnaður" loading="lazy">
+          <img src="myndir/web/sys-knx2.jpg" alt="KNX verkefni" loading="lazy">
+        </div>
+      </div>
+    </div>
+    <div class="sys-panel">
+      <div>
+        <h3>Basalte</h3>
+        <div class="sys-tag" data-i18n="sys3_tag">Hönnun í hæsta gæðaflokki</div>
+        <p data-i18n="sys3_p1">Basalte framleiðir einhverja fallegustu snertirofa og skjái sem völ er á — Sentido og Fibonacci rofana, Ellie snertiskjái og Asano hljóðkerfi. Búnaðurinn byggir á KNX staðlinum og fellur fullkomlega að vandaðri innanhússhönnun þar sem hvert smáatriði skiptir máli.</p>
+        <p data-i18n="sys3_p2">Rofarnir eru úr áli, messing, gleri eða leðri og fást í fjölda áferða — hannaðir til að falla að vönduðustu efnisvali. Þar sem Basalte byggir á KNX staðlinum má blanda búnaðinum saman við kerfi frá öðrum framleiðendum.</p>
+        <p data-i18n="sys3_p4">Vörulínan nær líka yfir Deseo hitastilla, Auro hreyfiskynjara og hurðasíma — þannig má stýra öllu heimilinu með samræmdu útliti í hæsta gæðaflokki.</p>
+        <p data-i18n="sys3_p3">Fyrir verkefni þar sem stjórnbúnaðurinn á að vera skartgripur heimilisins.</p>
+        <div class="sys-products">
+          <h4 data-i18n="sys_products">Helstu vörur & einingar</h4>
+          <div class="sp"><b>Sentido</b><span data-i18n="sys3_pr1">Snertirofi úr áli, messing, gleri eða leðri</span></div>
+          <div class="sp"><b>Fibonacci</b><span data-i18n="sys3_pr2">Snertirofi í hæsta gæðaflokki</span></div>
+          <div class="sp"><b>Ellie</b><span data-i18n="sys3_pr3">Snertiskjár fyrir allt heimilið</span></div>
+          <div class="sp"><b>Asano</b><span data-i18n="sys3_pr4">Multiroom hljóðkerfi</span></div>
+        </div>
+      </div>
+      <div class="sys-side">
+        <div class="sys-img"><img src="myndir/web/sys-basalte.jpg" alt="Basalte Ellie og Sentido" loading="lazy"></div>
+        <h4 data-i18n="sys_feat">Helstu eiginleikar</h4>
+        <ul>
+          <li data-i18n="sys3_f1">Sentido & Fibonacci snertirofar</li>
+          <li data-i18n="sys3_f2">Ellie snertiskjáir</li>
+          <li data-i18n="sys3_f3">Asano multiroom hljóðkerfi</li>
+          <li data-i18n="sys3_f4">Byggt á KNX staðlinum</li>
+        </ul>
+        <h4 data-i18n="sys_fit">Hentar sérstaklega</h4>
+        <ul>
+          <li data-i18n="sys3_s1">Hágæða heimili og villur</li>
+          <li data-i18n="sys3_s2">Verkefni með arkitekt eða innanhússhönnuði</li>
+          <li data-i18n="sys3_s3">Þar sem hönnunin skiptir öllu máli</li>
+        </ul>
+        <a class="sys-link" href="https://www.basalte.be" target="_blank" rel="noopener">basalte.be ↗</a>
+      </div>
+      <div class="sys-media two-vids">
+        <div>
+          <div class="sys-video"><iframe src="https://www.youtube-nocookie.com/embed/CyJ5vUTJEuo" title="Basalte Sentido" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="sm-cap" data-i18n="sys3_vid1">Sentido — opinbert myndband frá Basalte</div>
+        </div>
+        <div>
+          <div class="sys-video"><iframe src="https://www.youtube-nocookie.com/embed/8H73CXJW1kE" title="Basalte Ellie" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="sm-cap" data-i18n="sys3_vid2">Ellie — opinbert myndband frá Basalte</div>
+        </div>
+      </div>
+    </div>
+    <div class="sys-panel">
+      <div>
+        <h3>Plejd</h3>
+        <div class="sys-tag" data-i18n="sys5_tag">Snjöll lýsing án miðstöðvar</div>
+        <p data-i18n="sys5_p1">Plejd er sænskt kerfi fyrir snjalla ljósastýringu sem hefur slegið í gegn á Norðurlöndunum. Dimmarnir og rofarnir smellpassa í venjulegar rofadósir á bak við núverandi rofa — engin ný lögn og ekkert miðlægt stjórnkerfi — og tækin mynda sjálfkrafa öruggt Bluetooth mesh-net sín á milli.</p>
+        <p data-i18n="sys5_p2">Í appinu stillir þú senur, tímastýringar og astró-klukku sem fylgir sólarupprás og sólsetri — og með Plejd Gateway bætist við fjaraðgangur og raddstýring.</p>
+        <p data-i18n="sys5_p4">Vörulínan spannar dimmera og relé (DIM-01, DIM-02, REL-01), LED-drivera, DWN innfellda kastara, þráðlausa WPH hnappa og hreyfiskynjara — og appið sýnir meira að segja orkunotkun lýsingarinnar.</p>
+        <p data-i18n="sys5_p3">Einföld og hagkvæm leið til að gera lýsingu snjalla, sérstaklega í eldra húsnæði.</p>
+        <div class="sys-products">
+          <h4 data-i18n="sys_products">Helstu vörur & einingar</h4>
+          <div class="sp"><b>DIM-01 / DIM-02</b><span data-i18n="sys5_pr1">Dimmarar sem passa bak við núverandi rofa</span></div>
+          <div class="sp"><b>DWN-serían</b><span data-i18n="sys5_pr2">Dimmarar fyrir innfelld ljós</span></div>
+          <div class="sp"><b>WPH-01</b><span data-i18n="sys5_pr3">Þráðlaus veggrofi</span></div>
+          <div class="sp"><b>GWY-01 Gateway</b><span data-i18n="sys5_pr4">Fjaraðgangur og raddstýring</span></div>
+        </div>
+      </div>
+      <div class="sys-side">
+        <div class="sys-img"><img src="myndir/web/sys-plejd.jpg" alt="Plejd ljósastýring" loading="lazy"></div>
+        <h4 data-i18n="sys_feat">Helstu eiginleikar</h4>
+        <ul>
+          <li data-i18n="sys5_f1">Passar í venjulegar rofadósir</li>
+          <li data-i18n="sys5_f2">Bluetooth mesh — engin miðstöð nauðsynleg</li>
+          <li data-i18n="sys5_f3">Senur, tímastýring og astró-klukka</li>
+          <li data-i18n="sys5_f4">Gateway fyrir fjaraðgang og raddstýringu</li>
+        </ul>
+        <h4 data-i18n="sys_fit">Hentar sérstaklega</h4>
+        <ul>
+          <li data-i18n="sys5_s1">Eldra húsnæði og einfaldar endurbætur</li>
+          <li data-i18n="sys5_s2">Íbúðir og sumarhús</li>
+          <li data-i18n="sys5_s3">Hagkvæm snjallvæðing lýsingar</li>
+        </ul>
+        <a class="sys-link" href="https://www.plejd.com" target="_blank" rel="noopener">plejd.com ↗</a>
+      </div>
+      <div class="sys-media">
+        <div>
+          <div class="sys-video"><iframe src="https://www.youtube-nocookie.com/embed/XxUvLBE6wow" title="Plejd smart lighting" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="sm-cap" data-i18n="sys5_vid">Opinbert kynningarmyndband frá Plejd</div>
+        </div>
+        <div class="sm-imgs">
+          <img src="myndir/web/blikahjalli-2.jpg" alt="Verkefni Tæknisýnar" loading="lazy">
+          <img src="myndir/web/reykjahvoll.jpg" alt="Verkefni Tæknisýnar" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="kicker" data-i18n="work_kicker">Verkefni</div>
+    <h2 data-i18n="work_title">Valin <em>verkefni</em></h2>
+    <div class="masonry">
+      <div class="piece w7">
+        <img src="myndir/web/villa-branca.jpg" alt="Villa Branca" loading="lazy">
+        <div class="cap"><b data-i18n="w1">Villa Branca</b><span data-i18n="w1c">Lýsing · Rafhönnun</span></div>
+      </div>
+      <div class="piece w5">
+        <img src="myndir/web/thingvellir-sumarhus.jpg" alt="Sumarhús við Þingvelli" loading="lazy">
+        <div class="cap"><b data-i18n="w2">Sumarhús við Þingvelli</b><span data-i18n="w2c">Snjallhús · Lýsing</span></div>
+      </div>
+      <div class="piece w4">
+        <img src="myndir/web/hofdabakki.jpg" alt="Höfðabakki 9" loading="lazy">
+        <div class="cap"><b data-i18n="w3">Höfðabakki 9</b><span data-i18n="w3c">Atvinnuhúsnæði</span></div>
+      </div>
+      <div class="piece w4">
+        <img src="myndir/web/kinnargata.jpg" alt="Kinnargata 26" loading="lazy">
+        <div class="cap"><b data-i18n="w4">Kinnargata 26</b><span data-i18n="w4c">Lýsingarhönnun</span></div>
+      </div>
+      <div class="piece w4">
+        <img src="myndir/web/hjalli.jpg" alt="Hjalli 45" loading="lazy">
+        <div class="cap"><b data-i18n="w5">Hjalli 45</b><span data-i18n="w5c">Rafhönnun · Lýsing</span></div>
+      </div>
+      <div class="piece w4">
+        <img src="myndir/web/hraunholar.jpg" alt="Hraunhólar" loading="lazy">
+        <div class="cap"><b data-i18n="w6">Hraunhólar</b><span data-i18n="w6c">Lýsingarstýring</span></div>
+      </div>
+      <div class="piece w4">
+        <img src="myndir/web/reykjahvoll.jpg" alt="Reykjahvoll" loading="lazy">
+        <div class="cap"><b data-i18n="w7">Reykjahvoll</b><span data-i18n="w7c">Rafhönnun</span></div>
+      </div>
+      <div class="piece w4">
+        <img src="myndir/web/thingvellir-c.jpg" alt="Þingvellir C-gata" loading="lazy">
+        <div class="cap"><b data-i18n="w8">Þingvellir C-gata 5–9</b><span data-i18n="w8c">Sumarhús</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="ljos" id="lighting">
+  <div class="wrap ljos-grid">
+    <figure class="ljos-mynd">
+      <img src="myndir/web/ljos-af.jpg" alt="Bað í sumarhúsi við Þingvelli, slökkt á ljósunum" loading="lazy">
+      <img class="on" src="myndir/web/ljos-a.jpg" alt="" loading="lazy">
+      <figcaption data-i18n="lj_cap">Sumarhús við Þingvelli</figcaption>
+    </figure>
+    <div>
+      <div class="kicker" data-i18n="lj_kicker">Lýsing</div>
+      <h2 data-i18n="lj_title">Kveiktu <em>ljósin</em></h2>
+      <p class="lead" data-i18n="lj_lead">Sama rými, sama sjónarhorn. Eini munurinn er ljósið — ýttu á rofann.</p>
+      <button type="button" class="rofi" id="rofi" role="switch" aria-checked="false" aria-labelledby="rofiNafn">
+        <span class="rofi-plata"><span class="rofi-ljos"></span></span>
+        <span class="rofi-texti" aria-hidden="true"><span class="t-af" data-i18n="lj_on">Kveikja</span><span class="t-a" data-i18n="lj_off">Slökkva</span></span>
+        <span id="rofiNafn" hidden data-i18n="lj_aria">Ljós á baði</span>
+      </button>
+    </div>
+  </div>
+</section>
+<section class="quotebreak">
+  <div class="wrap">
+    <blockquote data-i18n="quote_text">„Besta tæknin er sú sem enginn tekur eftir — <em>aðeins áhrifunum af henni.“</em></blockquote>
+    <cite>— Tæknisýn</cite>
+  </div>
+</section>
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="portrait-frame">
+      <div class="portrait">
+        <img src="myndir/web/arnar.jpg" alt="Arnar — Tæknisýn">
+      </div>
+    </div>
+    <div>
+      <div class="kicker" data-i18n="about_kicker">Um mig</div>
+      <h2 data-i18n="about_title">Arnar — <em>hönnuður</em> að baki Tæknisýn</h2>
+      <p class="lead" data-i18n="about_p1">Ég hef starfað við rafhönnun og snjallhúsakerfi í rúman áratug. Bakgrunnur minn í BIM/Revit gerir mér kleift að fylgja verkefni alla leið — frá fyrstu hugmynd að fullbúinni hönnun.</p>
+      <p data-i18n="about_p2">Ég vinn náið með arkitektum og húseigendum og legg áherslu á að tæknin þjóni hönnuninni — aldrei öfugt. Útkoman er heimili og rými þar sem allt virkar, án þess að tæknin trani sér fram.</p>
+      <div class="creds">
+        <div class="cred"><b>Revit / BIM</b><span data-i18n="cred1">Rafhönnun & samræming</span></div>
+        <div class="cred"><b>Autodesk ACC</b><span data-i18n="cred2">Skýjasamvinna</span></div>
+        <div class="cred"><b>Loxone · free@home</b><span data-i18n="cred3">Hönnun snjallhúsakerfa</span></div>
+        <div class="cred"><b>Basalte · KNX</b><span data-i18n="cred5">Hágæða stjórnbúnaður</span></div>
+        <div class="cred"><b data-i18n="cred4b">Lýsing</b><span data-i18n="cred4">Lýsingarhönnun & útreikningar</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="process" id="process">
+  <div class="wrap">
+    <div class="kicker" data-i18n="proc_kicker">Ferlið</div>
+    <h2 data-i18n="proc_title">Svona <em>vinnum við saman</em></h2>
+    <div class="steps">
+      <div class="step"><div class="num">— 01</div><h3 data-i18n="p1_t">Samtal</h3><p data-i18n="p1_p">Við förum yfir hugmyndir þínar, þarfir og umfang — símtal eða fundur, þér að kostnaðarlausu.</p></div>
+      <div class="step"><div class="num">— 02</div><h3 data-i18n="p2_t">Tilboð</h3><p data-i18n="p2_p">Þú færð skýrt tilboð með verði, tímaáætlun og nákvæmlega því sem er innifalið.</p></div>
+      <div class="step"><div class="num">— 03</div><h3 data-i18n="p3_t">Hönnun</h3><p data-i18n="p3_p">Teikningar, útreikningar og samræming við arkitekt og aðra hönnuði — allt unnið í BIM/Revit.</p></div>
+      <div class="step"><div class="num">— 04</div><h3 data-i18n="p4_t">Afhending</h3><p data-i18n="p4_p">Fullbúin hönnunargögn afhent — og ég fylgi verkefninu eftir alla leið.</p></div>
+    </div>
+  </div>
+</section>
+<section class="faq-sec" id="faq">
+  <div class="wrap center">
+    <div class="kicker center-k" data-i18n="faq_kicker">Spurningar & svör</div>
+    <h2 data-i18n="faq_title">Algengar <em>spurningar</em></h2>
+  </div>
+  <div class="wrap">
+    <div class="faq">
+      <details><summary data-i18n="f1_q">Hvað kostar rafhönnun?</summary><p data-i18n="f1_a">Það fer eftir stærð og umfangi verkefnisins. Fylltu út tilboðsformið hér að neðan og þú færð tilboð án skuldbindinga — yfirleitt innan fárra daga.</p></details>
+      <details><summary data-i18n="f2_q">Hvenær í ferlinu ætti ég að hafa samband?</summary><p data-i18n="f2_a">Sem fyrst — helst um leið og arkitektateikningar liggja fyrir. Því fyrr sem rafhönnunin kemur inn í ferlið, því fleiri möguleikar eru í boði og því ódýrari verða breytingar.</p></details>
+      <details><summary data-i18n="f3_q">Þarf ég líka rafvirkja?</summary><p data-i18n="f3_a">Já — löggiltur rafverktaki sér um framkvæmdina sjálfa. Teikningarnar mínar tryggja að hann viti nákvæmlega hvað á að gera, og ég get bent þér á góða aðila ef þarf.</p></details>
+      <details><summary data-i18n="f4_q">Vinnur þú með arkitektinum mínum?</summary><p data-i18n="f4_a">Já. Ég vinn í Revit/BIM og samræmi rafhönnunina við arkitekt og aðra hönnuði í rauntíma í gegnum Autodesk Construction Cloud.</p></details>
+      <details><summary data-i18n="f5_q">Hvaða snjallkerfi ætti ég að velja?</summary><p data-i18n="f5_a">Það fer alfarið eftir verkefninu — skoðaðu kaflann „Kerfin" hér að ofan. Í fyrsta samtali fer ég yfir kostina með þér og ráðlegg það sem hentar verkefninu og fjárhagsáætluninni.</p></details>
+      <details><summary data-i18n="f6_q">Getur þú tekið við verkefni sem er þegar hafið?</summary><p data-i18n="f6_a">Já. Ég tek einnig að mér hálfkláruð verkefni, endurbætur og stækkanir.</p></details>
+    </div>
+  </div>
+</section>
+<section class="offer" id="offer">
+  <div class="wrap offer-grid">
+    <div class="offer-left">
+      <div class="kicker" data-i18n="q_kicker">Tilboð</div>
+      <h2 data-i18n="q_title">Segðu mér frá <em>verkefninu þínu</em></h2>
+      <p class="lead" data-i18n="q_lead">Fylltu út formið og ég sendi þér tilboð eins fljótt og hægt er. Því meiri upplýsingar, því nákvæmara tilboð.</p>
+      <div class="contact-mini">
+        <a href="mailto:arnar@tsyn.is">arnar@tsyn.is</a>
+        <a href="tel:+3548467203">+354 846 7203</a>
+        <a href="https://maps.google.com/?q=Dyngjugata+18,+210+Gar%C3%B0ab%C3%A6r" target="_blank" rel="noopener">Dyngjugata 18, 210 Garðabær</a>
+      </div>
+    </div>
+    <form id="quoteForm" onsubmit="return sendQuote(event)">
+      <div class="fgrid">
+        <div class="fld">
+          <label data-i18n="q_name">Nafn <span class="rq">*</span></label>
+          <input type="text" name="nafn" required>
+        </div>
+        <div class="fld">
+          <label data-i18n="q_email">Netfang <span class="rq">*</span></label>
+          <input type="email" name="netfang" required>
+        </div>
+        <div class="fld">
+          <label data-i18n="q_phone">Sími</label>
+          <input type="tel" name="simi">
+        </div>
+        <div class="fld">
+          <label data-i18n="q_kt">Kennitala <span class="rq">*</span></label>
+          <input type="text" name="kennitala" required inputmode="numeric"
+            pattern="\d{6}-?\d{4}" placeholder="000000-0000" data-i18n-title="q_kt_title" title="Kennitala: 10 tölustafir">
+        </div>
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off"
+          style="position:absolute;left:-9999px;width:1px;height:1px" aria-hidden="true">
+        <div class="fld">
+          <label data-i18n="q_type">Tegund verkefnis <span class="rq">*</span></label>
+          <select name="tegund" required>
+            <option value="" data-i18n="q_type_ph">Veldu tegund…</option>
+            <option data-i18n="q_t1">Íbúðarhús / einbýli</option>
+            <option data-i18n="q_t2">Fjölbýlishús</option>
+            <option data-i18n="q_t3">Sumarhús / bústaður</option>
+            <option data-i18n="q_t4">Atvinnuhúsnæði</option>
+            <option data-i18n="q_t5">Vöruhús / iðnaðarhús</option>
+            <option data-i18n="q_t6">Endurbætur / viðbygging</option>
+            <option data-i18n="q_t7">Annað</option>
+          </select>
+        </div>
+        <div class="fld">
+          <label data-i18n="q_size">Stærð (m²)</label>
+          <input type="number" name="staerd" min="0" data-i18n-ph="q_size_ph" placeholder="t.d. 180">
+        </div>
+        <div class="fld">
+          <label data-i18n="q_floors">Fjöldi hæða</label>
+          <select name="haedir">
+            <option value="" data-i18n="q_sel">Veldu…</option>
+            <option>1</option><option>2</option><option>3</option>
+            <option data-i18n="q_floors_more">4+</option>
+          </select>
+        </div>
+        <div class="fld full">
+          <label data-i18n="q_services">Þjónusta sem óskað er eftir</label>
+          <div class="checkrow">
+            <label class="chk"><input type="checkbox" name="thjonusta" value="Rafhönnun"><span data-i18n="q_s1">Rafhönnun</span></label>
+            <label class="chk"><input type="checkbox" name="thjonusta" value="Lýsingarhönnun"><span data-i18n="q_s2">Lýsingarhönnun</span></label>
+            <label class="chk"><input type="checkbox" name="thjonusta" value="Snjallhús (Loxone / free@home / Basalte)"><span data-i18n="q_s3">Snjallhús (Loxone / free@home / Basalte)</span></label>
+            <label class="chk"><input type="checkbox" name="thjonusta" value="Töfluteikningar"><span data-i18n="q_s4">Töfluteikningar</span></label>
+            <label class="chk"><input type="checkbox" name="thjonusta" value="Magnskrá"><span data-i18n="q_s8">Magnskrá</span></label>
+            <label class="chk"><input type="checkbox" name="thjonusta" value="Verklýsing"><span data-i18n="q_s9">Verklýsing</span></label>
+            <label class="chk"><input type="checkbox" name="thjonusta" value="Ráðgjöf"><span data-i18n="q_s6">Ráðgjöf</span></label>
+          </div>
+        </div>
+        <div class="fld">
+          <label data-i18n="q_when">Hvenær á að byrja?</label>
+          <select name="timarammi">
+            <option value="" data-i18n="q_sel">Veldu…</option>
+            <option data-i18n="q_w1">Sem fyrst</option>
+            <option data-i18n="q_w2">Innan 1–3 mánaða</option>
+            <option data-i18n="q_w3">Eftir 3+ mánuði</option>
+            <option data-i18n="q_w4">Er bara að skoða</option>
+          </select>
+        </div>
+        <div class="fld">
+          <label data-i18n="q_status">Staða verkefnis</label>
+          <select name="stada">
+            <option value="" data-i18n="q_sel">Veldu…</option>
+            <option data-i18n="q_st1">Hugmynd / á byrjunarstigi</option>
+            <option data-i18n="q_st2">Teikningar til (arkitekt)</option>
+            <option data-i18n="q_st3">Framkvæmd að hefjast</option>
+          </select>
+        </div>
+        <div class="fld full">
+          <label data-i18n="q_msg">Lýsing á verkefni</label>
+          <textarea name="skilabod" data-i18n-ph="q_msg_ph" placeholder="Staðsetning, séróskir, tímarammi — allt hjálpar."></textarea>
+        </div>
+      </div>
+      <div class="submit-row">
+        <button type="submit" class="btn solid" data-i18n="q_submit">Senda fyrirspurn</button>
+        <p class="form-note" data-i18n="q_note">Fyrirspurnin sendist beint af síðunni. Þú færð svar á netfangið sem þú gefur upp.</p>
+      </div>
+      <p class="form-ok" id="formOk" hidden data-i18n="q_ok">Takk fyrir! Fyrirspurnin er móttekin — ég svara eins fljótt og ég get.</p>
+      <div class="form-fail" id="formFail" hidden>
+        <p data-i18n="q_fail">Bein sending tókst ekki héðan (gerist t.d. þegar síðan er opnuð beint úr skrá). Þú getur sent fyrirspurnina með tölvupósti í staðinn:</p>
+        <a id="failMail" class="btn" href="#" data-i18n="q_fail_btn">Senda með tölvupósti</a>
+      </div>
+    </form>
+  </div>
+</section>
+<section class="calc-sec" id="calc">
+  <div class="wrap center">
+    <div class="kicker center-k" data-i18n="calc_kicker">Reiknivél</div>
+    <h2 data-i18n="calc_title">Gróft <em>verðmat</em></h2>
+    <p class="lead" data-i18n="calc_lead">Fáðu viðmiðunarverð á augabragði. Endanlegt tilboð byggist alltaf á nánari skoðun verkefnisins.</p>
+  </div>
+  <div class="wrap calc-grid">
+    <div class="calc-form">
+      <div class="calc-included" data-i18n="calc_included">Innifalið: raflagna- og lýsingarhönnun</div>
+      <div class="fld">
+        <label data-i18n="calc_type">Tegund húsnæðis</label>
+        <select id="cType" onchange="recalc()">
+          <option value="1300" data-i18n="calc_t1">Íbúðarhús / einbýli / sumarhús</option>
+          <option value="1800" data-i18n="calc_t2">Skrifstofur / iðnaðarbil / atvinnuhúsnæði</option>
+        </select>
+      </div>
+      <div class="fld">
+        <label data-i18n="calc_size">Stærð (m²)</label>
+        <input type="number" id="cSize" min="0" data-i18n-ph="q_size_ph" placeholder="t.d. 180" oninput="recalc()">
+      </div>
+      <div class="calc-checks">
+        <label class="chk"><input type="checkbox" id="cMagn" onchange="recalc()"><span data-i18n="calc_magn">Magnskrá</span></label>
+        <label class="chk"><input type="checkbox" id="cVerk" onchange="recalc()"><span data-i18n="calc_verk">Verklýsing</span></label>
+        <label class="chk"><input type="checkbox" id="cEin" onchange="recalc()"><span data-i18n="calc_ein">Einingarhús</span></label>
+      </div>
+    </div>
+    <div class="calc-result">
+      <div class="cr-row"><span data-i18n="cr_base">Grunnverð</span><b id="crBase">—</b></div>
+      <div class="cr-row" id="crMagnRow" hidden><span data-i18n="cr_magn">Magnskrá</span><b id="crMagn">—</b></div>
+      <div class="cr-row" id="crVerkRow" hidden><span data-i18n="cr_verk">Verklýsing</span><b id="crVerk">—</b></div>
+      <div class="cr-row"><span data-i18n="cr_sub">Samtals án vsk</span><b id="crSub">—</b></div>
+      <div class="cr-row"><span data-i18n="cr_vat">Vsk 24%</span><b id="crVat">—</b></div>
+      <div class="cr-row cr-total"><span data-i18n="cr_total">Samtals með vsk</span><b id="crTotal">—</b></div>
+      <div class="calc-ein-note" id="einNote" hidden data-i18n="calc_ein_note">Einingarhús: hönnun fyrir einingarhús er rukkuð sérstaklega í tímavinnu og bætist við verðið hér að ofan.</div>
+      <p class="calc-disclaimer" data-i18n="calc_note">Viðmiðunarverð — óskuldbindandi. Endanlegt verð fer eftir umfangi, sérþörfum og aðstæðum í verkefninu.</p>
+      <a class="btn solid" href="#offer" onclick="calcToForm()" data-i18n="calc_btn">Senda fyrirspurn með þessum forsendum</a>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <div class="fgrid-foot">
+      <div>
+        <img src="myndir/logo-white.png" alt="Tæknisýn" style="height:130px;width:auto;display:block">
+        <p data-i18n="foot_about">Rafhönnun, lýsingarhönnun og snjallhúsakerfi — þar sem tækni og fagurfræði mætast.</p>
+      </div>
+      <div>
+        <h4 data-i18n="foot_contact">Hafðu samband</h4>
+        <a href="mailto:arnar@tsyn.is">arnar@tsyn.is</a>
+        <a href="tel:+3548467203">+354 846 7203</a>
+        <a href="https://maps.google.com/?q=Dyngjugata+18,+210+Gar%C3%B0ab%C3%A6r" target="_blank" rel="noopener" data-i18n="foot_loc">Dyngjugata 18, 210 Garðabær</a>
+      </div>
+      <div>
+        <h4 data-i18n="foot_nav">Vefkort</h4>
+        <a href="#services" data-i18n="nav_services">Þjónusta</a>
+        <a href="#systems" data-i18n="nav_systems">Kerfin</a>
+        <a href="#work" data-i18n="nav_work">Verkefni</a>
+        <a href="#about" data-i18n="nav_about">Um mig</a>
+        <a href="#faq" data-i18n="nav_faq">Spurningar</a>
+        <a href="#offer" data-i18n="nav_offer">Tilboð</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="yr">2026</span> Tæknisýn — <span data-i18n="foot_rights">Allur réttur áskilinn</span></span>
+      <span data-i18n="foot_kt">Kennitala: 480223-0550</span>
+    </div>
+  </div>
+</footer>
+<a href="#offer" class="cta-float" id="ctaFloat" data-i18n="cta_float">Fá tilboð</a>
+<div class="lb" id="lb" hidden>
+  <button class="lb-x" onclick="closeLB()" aria-label="Loka">×</button>
+  <button class="lb-p" onclick="stepLB(-1)" aria-label="Fyrri">‹</button>
+  <img id="lbImg" src="" alt="">
+  <button class="lb-n" onclick="stepLB(1)" aria-label="Næsta">›</button>
+  <div class="lb-cap"><span id="lbTitle"></span><span id="lbCount"></span></div>
+</div>
+<script>
+const T = {
+  is:{
+    nav_services:"Þjónusta",nav_systems:"Kerfin",nav_work:"Verkefni",nav_about:"Um mig",nav_offer:"Tilboð",nav_faq:"Spurningar",
+    lj_kicker:"Lýsing",lj_title:"Kveiktu <em>ljósin</em>",lj_cap:"Sumarhús við Þingvelli",
+    lj_lead:"Sama rými, sama sjónarhorn. Eini munurinn er ljósið — ýttu á rofann.",
+    lj_on:"Kveikja",lj_off:"Slökkva",lj_aria:"Ljós á baði",
+    proc_kicker:"Ferlið",proc_title:"Svona <em>vinnum við saman</em>",
+    p1_t:"Samtal",p1_p:"Við förum yfir hugmyndir þínar, þarfir og umfang — símtal eða fundur, þér að kostnaðarlausu.",
+    p2_t:"Tilboð",p2_p:"Þú færð skýrt tilboð með verði, tímaáætlun og nákvæmlega því sem er innifalið.",
+    p3_t:"Hönnun",p3_p:"Teikningar, útreikningar og samræming við arkitekt og aðra hönnuði — allt unnið í BIM/Revit.",
+    p4_t:"Afhending",p4_p:"Fullbúin hönnunargögn afhent — og ég fylgi verkefninu eftir alla leið.",
+    faq_kicker:"Spurningar & svör",faq_title:"Algengar <em>spurningar</em>",
+    f1_q:"Hvað kostar rafhönnun?",f1_a:"Það fer eftir stærð og umfangi verkefnisins. Fylltu út tilboðsformið hér að neðan og þú færð tilboð án skuldbindinga — yfirleitt innan fárra daga.",
+    f2_q:"Hvenær í ferlinu ætti ég að hafa samband?",f2_a:"Sem fyrst — helst um leið og arkitektateikningar liggja fyrir. Því fyrr sem rafhönnunin kemur inn í ferlið, því fleiri möguleikar eru í boði og því ódýrari verða breytingar.",
+    f3_q:"Þarf ég líka rafvirkja?",f3_a:"Já — löggiltur rafverktaki sér um framkvæmdina sjálfa. Teikningarnar mínar tryggja að hann viti nákvæmlega hvað á að gera, og ég get bent þér á góða aðila ef þarf.",
+    f4_q:"Vinnur þú með arkitektinum mínum?",f4_a:"Já. Ég vinn í Revit/BIM og samræmi rafhönnunina við arkitekt og aðra hönnuði í rauntíma í gegnum Autodesk Construction Cloud.",
+    f5_q:"Hvaða snjallkerfi ætti ég að velja?",f5_a:"Það fer alfarið eftir verkefninu — skoðaðu kaflann „Kerfin\" hér að ofan. Í fyrsta samtali fer ég yfir kostina með þér og ráðlegg það sem hentar verkefninu og fjárhagsáætluninni.",
+    f6_q:"Getur þú tekið við verkefni sem er þegar hafið?",f6_a:"Já. Ég tek einnig að mér hálfkláruð verkefni, endurbætur og stækkanir.",
+    q_ok:"Takk fyrir! Fyrirspurnin er móttekin — ég svara eins fljótt og ég get.",
+    q_fail:"Bein sending tókst ekki héðan (gerist t.d. þegar síðan er opnuð beint úr skrá). Þú getur sent fyrirspurnina með tölvupósti í staðinn:",
+    q_fail_btn:"Senda með tölvupósti",
+    cta_float:"Fá tilboð",
+    calc_kicker:"Reiknivél",calc_title:"Gróft <em>verðmat</em>",
+    calc_lead:"Fáðu viðmiðunarverð á augabragði. Endanlegt tilboð byggist alltaf á nánari skoðun verkefnisins.",
+    calc_included:"Innifalið: raflagna- og lýsingarhönnun",
+    calc_type:"Tegund húsnæðis",
+    calc_t1:"Íbúðarhús / einbýli / sumarhús",
+    calc_t2:"Skrifstofur / iðnaðarbil / atvinnuhúsnæði",
+    calc_size:"Stærð (m²)",
+    calc_magn:"Magnskrá",calc_verk:"Verklýsing",calc_ein:"Einingarhús",
+    cr_base:"Grunnverð",cr_magn:"Magnskrá",cr_verk:"Verklýsing",
+    cr_sub:"Samtals án vsk",cr_vat:"Vsk 24%",cr_total:"Samtals með vsk",
+    calc_ein_note:"Einingarhús: hönnun fyrir einingarhús er rukkuð sérstaklega í tímavinnu og bætist við verðið hér að ofan.",
+    calc_note:"Viðmiðunarverð — óskuldbindandi. Endanlegt verð fer eftir umfangi, sérþörfum og aðstæðum í verkefninu.",
+    calc_btn:"Senda fyrirspurn með þessum forsendum",
+    hero_kicker:"Rafhönnun · Lýsing · Snjallhús",
+    hero_title:"Hönnun þar sem <em>tækni</em> og fagurfræði mætast",
+    hero_text:"Tæknisýn hannar raflagnir, lýsingu og snjallhúsakerfi fyrir vandaðar byggingar — í nánu samstarfi við arkitekta, hönnuði og húseigendur.",
+    hero_btn1:"Óska eftir tilboði",hero_btn2:"Skoða verkefni",hero_scroll:"Skruna",
+    intro_kicker:"Stofan",
+    intro_title:"Nákvæmni í hverju smáatriði — <em>frá fyrstu línu</em>",
+    intro_text:"Góð rafhönnun sést ekki — hún finnst. Rétt lýsing á réttum stað, tækni sem hverfur inn í arkitektúrinn og teikningar sem framkvæmdaaðilar treysta fullkomlega.",
+    fact2:"Revit hönnun",fact3:"verkefni",fact4:"snjallhús",
+    serv_kicker:"Þjónusta",serv_title:"Þrjú svið, <em>ein heildarsýn</em>",
+    s1_t:"Rafhönnun",s1_p:"Heildstæð hönnun raflagna í BIM/Revit — grunnmyndir, töfluteikningar og einlínumyndir sem standast kröfur og skila sér hnökralaust á framkvæmdastig.",
+    s1_t1:"Grunnmyndir",s1_t2:"Töfluteikningar",s1_t3:"Magntölur",
+    s2_t:"Lýsingarhönnun",s2_p:"Lýsing er arkitektúr. Ég hanna lýsingu sem dregur fram rými, efni og andrúmsloft — studda ljósaútreikningum og vönduðu vali á búnaði.",
+    s2_t1:"Lýsingarplön",s2_t2:"Ljósaútreikningar",s2_t3:"Val á búnaði",
+    s3_t:"Snjallhús",s3_p:"Tækni sem hverfur inn í heimilið. Lýsing, hiti, skygging og öryggi í einu samræmdu kerfi — Loxone, ABB free@home, KNX, Basalte eða Plejd, allt eftir verkefninu.",
+    s3_t1:"Loxone",s3_t2:"ABB free@home",s3_t3:"KNX",s3_t4:"Basalte",s3_t5:"Plejd",
+    sys_kicker:"Snjallhúsakerfi",sys_title:"Kerfin sem ég <em>vinn með</em>",
+    sys_lead:"Ekkert eitt kerfi hentar öllum verkefnum. Ég vinn með fimm af þeim bestu — smelltu á kerfin til að fræðast um styrkleika hvers og eins.",
+    sys_feat:"Helstu eiginleikar",sys_fit:"Hentar sérstaklega",sys_products:"Helstu vörur & einingar",
+    sys1_pr1:"Heilinn í kerfinu — keyrir alla sjálfvirkni",sys1_pr2:"Snertirofar úr gleri",
+    sys1_pr3:"Þráðbundnar og þráðlausar lagnir",sys1_pr4:"Multiroom hljóðkerfi",
+    sys1_vid:"Opinbert kynningarmyndband frá Loxone",
+    sys2_pr1:"7 tommu stjórnskjár á vegg",sys2_pr2:"Fjöldi lína og áferða",
+    sys2_pr3:"Stjórn og uppsetning í símanum",sys2_pr4:"Dyrasímakerfi í sama appi",
+    sys2_vid:"Opinbert kynningarmyndband frá Busch-Jaeger",
+    sys3_pr1:"Snertirofi úr áli, messing, gleri eða leðri",sys3_pr2:"Snertirofi í hæsta gæðaflokki",
+    sys3_pr3:"Snertiskjár fyrir allt heimilið",sys3_pr4:"Multiroom hljóðkerfi",
+    sys3_vid1:"Sentido — opinbert myndband frá Basalte",sys3_vid2:"Ellie — opinbert myndband frá Basalte",
+    sys4_pr1:"Burðarás kerfisins, lögð með raflögnunum",sys4_pr2:"Frá yfir 500 framleiðendum",
+    sys4_pr3:"Stýra ljósum, hita og gluggatjöldum úr töflu",sys4_pr4:"Forritunarumhverfi vottaðra aðila",
+    sys4_vid:"Opinbert myndband frá KNX Association",
+    sys5_pr1:"Dimmarar sem passa bak við núverandi rofa",sys5_pr2:"Dimmarar fyrir innfelld ljós",
+    sys5_pr3:"Þráðlaus veggrofi",sys5_pr4:"Fjaraðgangur og raddstýring",
+    sys5_vid:"Opinbert kynningarmyndband frá Plejd",
+    sys1_tag:"Eitt kerfi fyrir allt",
+    sys1_p1:"Loxone er heildstætt snjallhúsakerfi sem stýrir lýsingu, hita, skyggingu, öryggi og hljóðkerfi frá einum miðpunkti — Miniserver. Kerfið keyrir alfarið heima hjá þér, án skýjaþjónustu og án mánaðargjalda, og sjálfvirknin sér um heimilið án þess að þú þurfir að hugsa um það.",
+    sys1_p2:"Kerfið vex með heimilinu: hægt er að byrja með lýsingu og bæta síðar við hita, skyggingu, öryggi, hljóðkerfi og orkustýringu — allt í sama appi. Miniserver tengist hundruðum tegunda jaðarbúnaðar, frá Touch rofum og hitaskynjurum að orkumælum og myndavélum.",
+    sys1_p3:"Ég hanna Loxone kerfi frá grunni — raflagnir, búnaðarval og virknilýsingu — og skila fullbúnum hönnunargögnum til uppsetningaraðila.",
+    sys1_f1:"Lýsing, hiti, skygging, öryggi og hljóð í einu kerfi",sys1_f2:"Engin mánaðargjöld — allt keyrir heima",
+    sys1_f3:"Þráðbundið (Tree) og þráðlaust (Air)",sys1_f4:"Öflug sjálfvirkni og orkustýring",
+    sys1_s1:"Nýbyggingar og stærri endurbætur",sys1_s2:"Heimili sem vilja fulla sjálfvirkni",sys1_s3:"Sumarhús með fjarvöktun og fjarstýringu",
+    sys2_tag:"ABB / Busch-Jaeger · Einfalt og áreiðanlegt",
+    sys2_p1:"free@home frá ABB stýrir lýsingu, skyggingu, hita og dyrasíma á einfaldan og áreiðanlegan hátt. Kerfið notar fallega Busch-Jaeger rofa, er fljótlegt í uppsetningu og einfalt í daglegri notkun — og tengist snjallbúnaði á borð við Philips Hue, Sonos og raddstýringar.",
+    sys2_p2:"Kerfið er hannað fyrir venjulegar raflagnir og hentar því jafn vel í nýbyggingar og eldri hús. Öllu má stýra í appi, með rofum eða sjálfvirkt eftir tíma og birtu — og dyrasímalausn ABB-Welcome fellur beint inn í sama app.",
+    sys2_p3:"Frábær kostur þegar óskað er eftir traustu kerfi frá einum stærsta rafbúnaðarframleiðanda heims — án flókinnar forritunar.",
+    sys2_f1:"Lýsing, skygging, hiti og dyrasími",sys2_f2:"Fallegir Busch-Jaeger rofar",
+    sys2_f3:"Þráðbundið eða þráðlaust — hentar í endurbætur",sys2_f4:"Tengist Philips Hue, Sonos, Google og Alexa",
+    sys2_s1:"Íbúðir og fjölbýlishús",sys2_s2:"Endurbætur án mikils rasks",sys2_s3:"Þá sem vilja einfalt og traust kerfi",
+    sys3_tag:"Hönnun í hæsta gæðaflokki",
+    sys3_p1:"Basalte framleiðir einhverja fallegustu snertirofa og skjái sem völ er á — Sentido og Fibonacci rofana, Ellie snertiskjái og Asano hljóðkerfi. Búnaðurinn byggir á KNX staðlinum og fellur fullkomlega að vandaðri innanhússhönnun þar sem hvert smáatriði skiptir máli.",
+    sys3_p2:"Rofarnir eru úr áli, messing, gleri eða leðri og fást í fjölda áferða — hannaðir til að falla að vönduðustu efnisvali. Þar sem Basalte byggir á KNX staðlinum má blanda búnaðinum saman við kerfi frá öðrum framleiðendum.",
+    sys3_p4:"Vörulínan nær líka yfir Deseo hitastilla, Auro hreyfiskynjara og hurðasíma — þannig má stýra öllu heimilinu með samræmdu útliti í hæsta gæðaflokki.",
+    sys3_p3:"Fyrir verkefni þar sem stjórnbúnaðurinn á að vera skartgripur heimilisins.",
+    sys3_f1:"Sentido & Fibonacci snertirofar",sys3_f2:"Ellie snertiskjáir",
+    sys3_f3:"Asano multiroom hljóðkerfi",sys3_f4:"Byggt á KNX staðlinum",
+    sys3_s1:"Hágæða heimili og villur",sys3_s2:"Verkefni með arkitekt eða innanhússhönnuði",sys3_s3:"Þar sem hönnunin skiptir öllu máli",
+    sys4_tag:"Alþjóðlegur staðall · Framtíðaröryggi",
+    sys4_p1:"KNX er alþjóðlegur opinn staðall fyrir byggingasjálfvirkni sem hefur verið í notkun í yfir 30 ár. Yfir 500 framleiðendur um allan heim framleiða KNX-vottaðan búnað sem vinnur saman — rofar, skynjarar, dimmar og stýringar — þannig að þú ert aldrei bundinn einum framleiðanda.",
+    sys4_p2:"Kerfið byggir á þráðbundnu bus-neti sem er lagt með raflögnunum og er þekkt fyrir einstakan áreiðanleika. KNX er jafn algengt í stórum atvinnubyggingum og í vönduðustu einbýlishúsum — og hágæða búnaður á borð við Basalte byggir einmitt á KNX.",
+    sys4_p3:"KNX kerfi eru forrituð í ETS af vottuðum aðila og geta þjónað byggingu í áratugi.",
+    sys4_f1:"Opinn staðall — yfir 500 framleiðendur",sys4_f2:"Lýsing, skygging, hiti og loftræsting",
+    sys4_f3:"Einstakur áreiðanleiki og ending",sys4_f4:"Óháð einstökum framleiðanda — framtíðaröruggt",
+    sys4_s1:"Stærri byggingar og atvinnuhúsnæði",sys4_s2:"Glæsihús með hágæða búnaði",sys4_s3:"Verkefni sem eiga að endast áratugi",
+    sys5_tag:"Snjöll lýsing án miðstöðvar",
+    sys5_p1:"Plejd er sænskt kerfi fyrir snjalla ljósastýringu sem hefur slegið í gegn á Norðurlöndunum. Dimmarnir og rofarnir smellpassa í venjulegar rofadósir á bak við núverandi rofa — engin ný lögn og ekkert miðlægt stjórnkerfi — og tækin mynda sjálfkrafa öruggt Bluetooth mesh-net sín á milli.",
+    sys5_p2:"Í appinu stillir þú senur, tímastýringar og astró-klukku sem fylgir sólarupprás og sólsetri — og með Plejd Gateway bætist við fjaraðgangur og raddstýring.",
+    sys5_p4:"Vörulínan spannar dimmera og relé (DIM-01, DIM-02, REL-01), LED-drivera, DWN innfellda kastara, þráðlausa WPH hnappa og hreyfiskynjara — og appið sýnir meira að segja orkunotkun lýsingarinnar.",
+    sys5_p3:"Einföld og hagkvæm leið til að gera lýsingu snjalla, sérstaklega í eldra húsnæði.",
+    sys5_f1:"Passar í venjulegar rofadósir",sys5_f2:"Bluetooth mesh — engin miðstöð nauðsynleg",
+    sys5_f3:"Senur, tímastýring og astró-klukka",sys5_f4:"Gateway fyrir fjaraðgang og raddstýringu",
+    sys5_s1:"Eldra húsnæði og einfaldar endurbætur",sys5_s2:"Íbúðir og sumarhús",sys5_s3:"Hagkvæm snjallvæðing lýsingar",
+    work_kicker:"Verkefni",work_title:"Valin <em>verkefni</em>",ph:"Mynd kemur hér",
+    w1:"Villa Branca",w1c:"Lýsing · Rafhönnun",
+    w2:"Sumarhús við Þingvelli",w2c:"Snjallhús · Lýsing",
+    w3:"Höfðabakki 9",w3c:"Atvinnuhúsnæði",
+    w4:"Kinnargata 26",w4c:"Lýsingarhönnun",
+    w5:"Hjalli 45",w5c:"Rafhönnun · Lýsing",
+    w6:"Hraunhólar",w6c:"Lýsingarstýring",
+    w7:"Reykjahvoll",w7c:"Rafhönnun",
+    w8:"Þingvellir C-gata 5–9",w8c:"Sumarhús",
+    quote_text:"„Besta tæknin er sú sem enginn tekur eftir — <em>aðeins áhrifunum af henni.“</em>",
+    about_kicker:"Um mig",about_title:"Arnar — <em>hönnuður</em> að baki Tæknisýn",
+    about_p1:"Ég hef starfað við rafhönnun og snjallhúsakerfi í rúman áratug. Bakgrunnur minn í BIM/Revit gerir mér kleift að fylgja verkefni alla leið — frá fyrstu hugmynd að fullbúinni hönnun.",
+    about_p2:"Ég vinn náið með arkitektum og húseigendum og legg áherslu á að tæknin þjóni hönnuninni — aldrei öfugt. Útkoman er heimili og rými þar sem allt virkar, án þess að tæknin trani sér fram.",
+    about_photo:"Mynd af þér kemur hér",
+    cred1:"Rafhönnun & samræming",cred2:"Skýjasamvinna",cred3:"Hönnun snjallhúsakerfa",cred5:"Hágæða stjórnbúnaður",cred4b:"Lýsing",cred4:"Lýsingarhönnun & útreikningar",
+    q_kicker:"Tilboð",q_title:"Segðu mér frá <em>verkefninu þínu</em>",
+    q_lead:"Fylltu út formið og ég sendi þér tilboð eins fljótt og hægt er. Því meiri upplýsingar, því nákvæmara tilboð.",
+    q_name:'Nafn <span class="rq">*</span>',q_email:'Netfang <span class="rq">*</span>',q_phone:"Sími",q_kt:'Kennitala <span class="rq">*</span>',
+    q_type:'Tegund verkefnis <span class="rq">*</span>',q_type_ph:"Veldu tegund…",q_sel:"Veldu…",
+    q_t1:"Íbúðarhús / einbýli",q_t2:"Fjölbýlishús",q_t3:"Sumarhús / bústaður",q_t4:"Atvinnuhúsnæði",q_t5:"Vöruhús / iðnaðarhús",q_t6:"Endurbætur / viðbygging",q_t7:"Annað",
+    q_size:"Stærð (m²)",q_size_ph:"t.d. 180",q_kt_title:"Kennitala: 10 tölustafir",q_floors:"Fjöldi hæða",q_floors_more:"4+",
+    q_services:"Þjónusta sem óskað er eftir",
+    q_s1:"Rafhönnun",q_s2:"Lýsingarhönnun",q_s3:"Snjallhús (Loxone / free@home / Basalte)",q_s4:"Töfluteikningar",q_s8:"Magnskrá",q_s9:"Verklýsing",q_s6:"Ráðgjöf",
+    q_when:"Hvenær á að byrja?",q_w1:"Sem fyrst",q_w2:"Innan 1–3 mánaða",q_w3:"Eftir 3+ mánuði",q_w4:"Er bara að skoða",
+    q_status:"Staða verkefnis",q_st1:"Hugmynd / á byrjunarstigi",q_st2:"Teikningar til (arkitekt)",q_st3:"Framkvæmd að hefjast",
+    q_msg:"Lýsing á verkefni",q_msg_ph:"Staðsetning, séróskir, tímarammi — allt hjálpar.",
+    q_submit:"Senda fyrirspurn",
+    q_note:"Fyrirspurnin sendist beint af síðunni. Þú færð svar á netfangið sem þú gefur upp.",
+    foot_about:"Rafhönnun, lýsingarhönnun og snjallhúsakerfi — þar sem tækni og fagurfræði mætast.",
+    foot_contact:"Hafðu samband",foot_loc:"Dyngjugata 18, 210 Garðabær",foot_nav:"Vefkort",
+    foot_rights:"Allur réttur áskilinn",foot_kt:"Kennitala: 480223-0550"
+  },
+  en:{
+    nav_services:"Services",nav_systems:"Systems",nav_work:"Projects",nav_about:"About",nav_offer:"Quote",nav_faq:"FAQ",
+    lj_kicker:"Lighting",lj_title:"Turn on <em>the lights</em>",lj_cap:"Summer house by Þingvellir",
+    lj_lead:"Same room, same angle. The only difference is the light — press the switch.",
+    lj_on:"Turn on",lj_off:"Turn off",lj_aria:"Bathroom light",
+    proc_kicker:"The process",proc_title:"How we <em>work together</em>",
+    p1_t:"Conversation",p1_p:"We go over your ideas, needs and scope — a call or a meeting, free of charge.",
+    p2_t:"Quote",p2_p:"You receive a clear quote with price, timeline and exactly what's included.",
+    p3_t:"Design",p3_p:"Drawings, calculations and coordination with your architect and other designers — all in BIM/Revit.",
+    p4_t:"Delivery",p4_p:"Finished design documents delivered — with follow-up all the way.",
+    faq_kicker:"Questions & answers",faq_title:"Frequently asked <em>questions</em>",
+    f1_q:"What does electrical design cost?",f1_a:"It depends on the size and scope of the project. Fill in the quote form below and you'll receive a no-obligation quote — usually within a few days.",
+    f2_q:"When should I get in touch?",f2_a:"As early as possible — ideally as soon as architect drawings exist. The earlier electrical design enters the process, the more options are available and the cheaper changes are.",
+    f3_q:"Do I also need an electrician?",f3_a:"Yes — a certified electrical contractor handles the installation itself. My drawings ensure they know exactly what to do, and I can recommend good people if needed.",
+    f4_q:"Do you work with my architect?",f4_a:"Yes. I work in Revit/BIM and coordinate the electrical design with your architect and other designers in real time through Autodesk Construction Cloud.",
+    f5_q:"Which smart-home system should I choose?",f5_a:"It depends entirely on the project — see the \"Systems\" section above. In our first conversation I'll go through the options and recommend what fits your project and budget.",
+    f6_q:"Can you take over a project that's already started?",f6_a:"Yes. I also take on half-finished projects, renovations and extensions.",
+    q_ok:"Thank you! Your request has been received — I'll reply as soon as I can.",
+    q_fail:"Direct sending didn't work from here (happens e.g. when the page is opened straight from a file). You can send the request by email instead:",
+    q_fail_btn:"Send by email",
+    cta_float:"Get a quote",
+    calc_kicker:"Calculator",calc_title:"Instant <em>estimate</em>",
+    calc_lead:"Get a ballpark price instantly. A final quote is always based on a closer look at the project.",
+    calc_included:"Includes: electrical and lighting design",
+    calc_type:"Type of building",
+    calc_t1:"Residential / house / summer house",
+    calc_t2:"Offices / industrial / commercial",
+    calc_size:"Size (m²)",
+    calc_magn:"Bill of quantities",calc_verk:"Work specification",calc_ein:"Prefab house",
+    cr_base:"Base price",cr_magn:"Bill of quantities",cr_verk:"Work specification",
+    cr_sub:"Total excl. VAT",cr_vat:"VAT 24%",cr_total:"Total incl. VAT",
+    calc_ein_note:"Prefab houses: design work for prefab construction is charged separately at an hourly rate, in addition to the price above.",
+    calc_note:"Indicative and non-binding. The final price depends on scope, special requirements and project conditions.",
+    calc_btn:"Request a quote with these details",
+    hero_kicker:"Electrical design · Lighting · Smart homes",
+    hero_title:"Design where <em>technology</em> meets aesthetics",
+    hero_text:"Tæknisýn designs electrical systems, lighting and smart homes for refined buildings — in close collaboration with architects, designers and homeowners.",
+    hero_btn1:"Request a quote",hero_btn2:"View projects",hero_scroll:"Scroll",
+    intro_kicker:"The studio",
+    intro_title:"Precision in every detail — <em>from the first line</em>",
+    intro_text:"Good electrical design isn't seen — it's felt. The right light in the right place, technology that disappears into the architecture, and drawings that contractors trust completely.",
+    fact2:"Revit design",fact3:"projects",fact4:"smart homes",
+    serv_kicker:"Services",serv_title:"Three disciplines, <em>one vision</em>",
+    s1_t:"Electrical design",s1_p:"Complete electrical design in BIM/Revit — floor plans, panel schedules and single-line diagrams that meet the standards and translate seamlessly to the construction site.",
+    s1_t1:"Floor plans",s1_t2:"Panel drawings",s1_t3:"Quantities",
+    s2_t:"Lighting design",s2_p:"Light is architecture. I design lighting that reveals space, material and atmosphere — supported by calculations and a careful selection of fixtures.",
+    s2_t1:"Lighting plans",s2_t2:"Light calculations",s2_t3:"Fixture selection",
+    s3_t:"Smart homes",s3_p:"Technology that disappears into the home. Lighting, heating, shading and security in one coherent system — Loxone, ABB free@home, KNX, Basalte or Plejd, depending on the project.",
+    s3_t1:"Loxone",s3_t2:"ABB free@home",s3_t3:"KNX",s3_t4:"Basalte",s3_t5:"Plejd",
+    sys_kicker:"Smart-home systems",sys_title:"The systems I <em>work with</em>",
+    sys_lead:"No single system fits every project. I work with five of the best — click each one to learn its strengths.",
+    sys_feat:"Key features",sys_fit:"Especially suited for",sys_products:"Key products & components",
+    sys1_pr1:"The brain of the system — runs all automation",sys1_pr2:"Glass touch switches",
+    sys1_pr3:"Wired and wireless infrastructure",sys1_pr4:"Multiroom audio",
+    sys1_vid:"Official video from Loxone",
+    sys2_pr1:"7-inch wall control panel",sys2_pr2:"Many ranges and finishes",
+    sys2_pr3:"Control and setup on your phone",sys2_pr4:"Door entry in the same app",
+    sys2_vid:"Official video from Busch-Jaeger",
+    sys3_pr1:"Touch switch in aluminium, brass, glass or leather",sys3_pr2:"Premium touch switch",
+    sys3_pr3:"Touchscreen for the whole home",sys3_pr4:"Multiroom audio",
+    sys3_vid1:"Sentido — official video from Basalte",sys3_vid2:"Ellie — official video from Basalte",
+    sys4_pr1:"The backbone, installed with the wiring",sys4_pr2:"From over 500 manufacturers",
+    sys4_pr3:"Drive lights, heating and blinds from the panel",sys4_pr4:"The certified programming environment",
+    sys4_vid:"Official video from the KNX Association",
+    sys5_pr1:"Dimmers that fit behind your existing switches",sys5_pr2:"Dimmers for recessed downlights",
+    sys5_pr3:"Wireless wall switch",sys5_pr4:"Remote access and voice control",
+    sys5_vid:"Official video from Plejd",
+    sys1_tag:"One system for everything",
+    sys1_p1:"Loxone is a complete smart-home platform that controls lighting, heating, shading, security and audio from a single brain — the Miniserver. Everything runs locally in your home, with no cloud dependency and no monthly fees, and the automation takes care of the house so you don't have to think about it.",
+    sys1_p2:"The system grows with the home: start with lighting and add heating, shading, security, audio and energy management later — all in the same app. The Miniserver connects to hundreds of peripheral types, from Touch switches and climate sensors to energy meters and cameras.",
+    sys1_p3:"I design Loxone systems from the ground up — wiring, equipment selection and functional specification — and deliver complete design documents to the installer.",
+    sys1_f1:"Lighting, heating, shading, security and audio in one system",sys1_f2:"No monthly fees — everything runs locally",
+    sys1_f3:"Wired (Tree) and wireless (Air)",sys1_f4:"Powerful automation and energy management",
+    sys1_s1:"New builds and larger renovations",sys1_s2:"Homes that want full automation",sys1_s3:"Summer houses with remote monitoring and control",
+    sys2_tag:"ABB / Busch-Jaeger · Simple and reliable",
+    sys2_p1:"free@home from ABB controls lighting, shading, heating and door communication in a simple, reliable way. It uses elegant Busch-Jaeger switches, is quick to commission and easy to live with — and connects to Philips Hue, Sonos and voice assistants.",
+    sys2_p2:"The system is designed for conventional wiring, making it equally at home in new builds and older houses. Control everything from the app, from switches, or automatically by time and daylight — and the ABB-Welcome door-entry system integrates into the same app.",
+    sys2_p3:"An excellent choice when you want a solid system from one of the world's largest electrical manufacturers — without complex programming.",
+    sys2_f1:"Lighting, shading, heating and door entry",sys2_f2:"Elegant Busch-Jaeger switches",
+    sys2_f3:"Wired or wireless — great for renovations",sys2_f4:"Connects to Philips Hue, Sonos, Google and Alexa",
+    sys2_s1:"Apartments and multi-family buildings",sys2_s2:"Renovations with minimal disruption",sys2_s3:"Those who want a simple, dependable system",
+    sys3_tag:"Design-first luxury",
+    sys3_p1:"Basalte makes some of the most beautiful touch switches and screens available — the Sentido and Fibonacci switches, Ellie touchscreens and Asano multiroom audio. Built on the KNX standard, it integrates perfectly into refined interiors where every detail matters.",
+    sys3_p2:"The switches come in aluminium, brass, glass or leather in a range of finishes — made to match the finest material palettes. And since Basalte is built on the KNX standard, it combines freely with equipment from other manufacturers.",
+    sys3_p4:"The range also includes Deseo thermostats, Auro presence detectors and door stations — so the whole home can be controlled with one consistent, top-tier look.",
+    sys3_p3:"For projects where the controls should be the jewellery of the home.",
+    sys3_f1:"Sentido & Fibonacci touch switches",sys3_f2:"Ellie touchscreens",
+    sys3_f3:"Asano multiroom audio",sys3_f4:"Built on the KNX standard",
+    sys3_s1:"High-end homes and villas",sys3_s2:"Projects with an architect or interior designer",sys3_s3:"Where design matters above all",
+    sys4_tag:"International standard · Future-proof",
+    sys4_p1:"KNX is the international open standard for building automation, in use for over 30 years. More than 500 manufacturers worldwide make KNX-certified equipment that works together — switches, sensors, dimmers and controllers — so you are never locked to a single vendor.",
+    sys4_p2:"It runs on a wired bus installed alongside the electrical wiring and is renowned for exceptional reliability. KNX is equally common in large commercial buildings and the finest private homes — and high-end equipment like Basalte is built on KNX.",
+    sys4_p3:"KNX systems are programmed in ETS by a certified professional and can serve a building for decades.",
+    sys4_f1:"Open standard — 500+ manufacturers",sys4_f2:"Lighting, shading, heating and ventilation",
+    sys4_f3:"Exceptional reliability and longevity",sys4_f4:"Vendor-independent — future-proof",
+    sys4_s1:"Larger buildings and commercial premises",sys4_s2:"Luxury homes with high-end equipment",sys4_s3:"Projects meant to last for decades",
+    sys5_tag:"Smart lighting without a hub",
+    sys5_p1:"Plejd is a Swedish smart-lighting system that has taken the Nordics by storm. The dimmers and switches fit into standard wall boxes behind your existing switches — no new wiring, no central controller — and the devices automatically form a secure Bluetooth mesh network.",
+    sys5_p2:"In the app you set up scenes, schedules and an astro clock that follows sunrise and sunset — and the Plejd Gateway adds remote access and voice control.",
+    sys5_p4:"The range covers dimmers and relays (DIM-01, DIM-02, REL-01), LED drivers, DWN recessed downlights, wireless WPH buttons and motion sensors — and the app even shows your lighting's energy consumption.",
+    sys5_p3:"A simple, cost-effective way to make lighting smart, especially in older buildings.",
+    sys5_f1:"Fits standard wall boxes",sys5_f2:"Bluetooth mesh — no hub required",
+    sys5_f3:"Scenes, schedules and astro clock",sys5_f4:"Gateway for remote access and voice control",
+    sys5_s1:"Older buildings and simple renovations",sys5_s2:"Apartments and summer houses",sys5_s3:"Cost-effective smart lighting",
+    work_kicker:"Projects",work_title:"Selected <em>work</em>",ph:"Photo coming here",
+    w1:"Villa Branca",w1c:"Lighting · Electrical",
+    w2:"Summer house, Þingvellir",w2c:"Smart home · Lighting",
+    w3:"Höfðabakki 9",w3c:"Commercial",
+    w4:"Kinnargata 26",w4c:"Lighting design",
+    w5:"Hjalli 45",w5c:"Electrical · Lighting",
+    w6:"Hraunhólar",w6c:"Lighting control",
+    w7:"Reykjahvoll",w7c:"Electrical design",
+    w8:"Þingvellir C-gata 5–9",w8c:"Summer houses",
+    quote_text:"“The best technology is the kind no one notices — <em>only its effect.”</em>",
+    about_kicker:"About",about_title:"Arnar — the <em>designer</em> behind Tæknisýn",
+    about_p1:"I have worked in electrical design and smart-home systems for over a decade. My background in BIM/Revit lets me follow a project all the way — from first idea to finished design.",
+    about_p2:"I work closely with architects and homeowners, and I believe technology should serve the design — never the other way around. The result: homes and spaces where everything works, without the technology drawing attention to itself.",
+    about_photo:"Your photo goes here",
+    cred1:"Electrical design & coordination",cred2:"Cloud collaboration",cred3:"Smart-home system design",cred5:"High-end controls",cred4b:"Lighting",cred4:"Lighting design & calculations",
+    q_kicker:"Quote",q_title:"Tell me about <em>your project</em>",
+    q_lead:"Fill in the form and I'll send you a quote as soon as possible. The more detail, the more accurate the quote.",
+    q_name:'Name <span class="rq">*</span>',q_email:'Email <span class="rq">*</span>',q_phone:"Phone",q_kt:'National ID — kennitala <span class="rq">*</span>',
+    q_type:'Project type <span class="rq">*</span>',q_type_ph:"Choose type…",q_sel:"Choose…",
+    q_t1:"House / single-family",q_t2:"Apartment building",q_t3:"Summer house / cabin",q_t4:"Commercial",q_t5:"Warehouse / industrial",q_t6:"Renovation / extension",q_t7:"Other",
+    q_size:"Size (m²)",q_size_ph:"e.g. 180",q_kt_title:"National ID: 10 digits",q_floors:"Number of floors",q_floors_more:"4+",
+    q_services:"Services requested",
+    q_s1:"Electrical design",q_s2:"Lighting design",q_s3:"Smart home (Loxone / free@home / Basalte)",q_s4:"Panel drawings",q_s8:"Bill of quantities",q_s9:"Work specification",q_s6:"Consulting",
+    q_when:"When do you want to start?",q_w1:"As soon as possible",q_w2:"Within 1–3 months",q_w3:"In 3+ months",q_w4:"Just exploring",
+    q_status:"Project status",q_st1:"Idea / early stage",q_st2:"Architect drawings ready",q_st3:"Construction starting",
+    q_msg:"Project description",q_msg_ph:"Location, special wishes, timeline — everything helps.",
+    q_submit:"Send request",
+    q_note:"Your request is sent directly from the site. You'll receive a reply at the email you provide.",
+    foot_about:"Electrical design, lighting design and smart-home systems — where technology meets aesthetics.",
+    foot_contact:"Contact",foot_loc:"Dyngjugata 18, 210 Garðabær, Iceland",foot_nav:"Sitemap",
+    foot_rights:"All rights reserved",foot_kt:"Reg. no: 480223-0550"
+  }
+};
+let lang="is";
+try{ if(localStorage.getItem("tsyn-lang")==="en") lang="en"; }catch(e){}
+function applyLang(){
+  const d=T[lang];
+  document.documentElement.lang=lang;
+  document.querySelectorAll("[data-i18n]").forEach(el=>{
+    const k=el.getAttribute("data-i18n");
+    if(d[k]!==undefined) el.innerHTML=d[k];
+  });
+  document.querySelectorAll("[data-i18n-ph]").forEach(el=>{
+    const k=el.getAttribute("data-i18n-ph");
+    if(d[k]!==undefined) el.placeholder=d[k];
+  });
+  document.querySelectorAll("[data-i18n-title]").forEach(el=>{
+    const k=el.getAttribute("data-i18n-title");
+    if(d[k]!==undefined) el.title=d[k];
+  });
+  document.getElementById("langBtn").textContent=(lang==="is")?"EN":"IS";
+}
+function toggleLang(){
+  lang=(lang==="is")?"en":"is";
+  try{ localStorage.setItem("tsyn-lang", lang); }catch(e){}
+  applyLang();
+}
+const LB_COUNT = {"villa-branca":6,"thingvellir-sumarhus":6,"hofdabakki":6,
+  "kinnargata":4,"hjalli":4,"hraunholar":4,"reykjahvoll":4,"thingvellir-c":4};
+let lbSlug = null, lbIdx = 0, lbTitleTxt = "";
+function lbSrc(slug, i){
+  return i === 0 ? "myndir/web/"+slug+".jpg" : "myndir/web/lb/"+slug+"-"+(i+1)+".jpg";
+}
+function renderLB(){
+  document.getElementById("lbImg").src = lbSrc(lbSlug, lbIdx);
+  document.getElementById("lbTitle").textContent = lbTitleTxt;
+  document.getElementById("lbCount").textContent = (lbIdx+1)+" / "+LB_COUNT[lbSlug];
+}
+function openLB(slug, title){
+  lbSlug = slug; lbIdx = 0; lbTitleTxt = title;
+  document.getElementById("lb").hidden = false;
+  document.body.classList.add("lb-open");
+  renderLB();
+}
+function closeLB(){
+  document.getElementById("lb").hidden = true;
+  document.body.classList.remove("lb-open");
+}
+function stepLB(d){
+  lbIdx = (lbIdx + d + LB_COUNT[lbSlug]) % LB_COUNT[lbSlug];
+  renderLB();
+}
+document.querySelectorAll(".piece").forEach(p=>{
+  const img = p.querySelector("img");
+  if(!img) return;
+  const slug = img.getAttribute("src").split("/").pop().replace(".jpg","");
+  if(!LB_COUNT[slug]) return;
+  p.addEventListener("click", ()=>{
+    const cap = p.querySelector(".cap b");
+    openLB(slug, cap ? cap.textContent : "");
+  });
+});
+document.getElementById("lb").addEventListener("click", e=>{
+  if(e.target.id === "lb") closeLB();
+});
+document.addEventListener("keydown", e=>{
+  if(document.getElementById("lb").hidden) return;
+  if(e.key === "Escape") closeLB();
+  if(e.key === "ArrowLeft") stepLB(-1);
+  if(e.key === "ArrowRight") stepLB(1);
+});
+document.getElementById("rofi").addEventListener("click", e=>{
+  const on = document.getElementById("lighting").classList.toggle("kveikt");
+  e.currentTarget.setAttribute("aria-checked", on);
+});
+(function(){
+  const els = Array.from(document.querySelectorAll(
+    ".intro-grid, .svc, .piece, .step, .faq details, .ljos-grid, .about-grid, #quoteForm, .offer-left, section > .wrap > h2, section > .wrap.center"
+  ));
+  els.forEach(el=>el.classList.add("rv"));
+  let pending = els.slice();
+  function check(){
+    if(!pending.length) return;
+    const limit = window.innerHeight * 0.92;
+    pending = pending.filter(el=>{
+      const r = el.getBoundingClientRect();
+      if(r.top < limit && r.bottom > 0 && r.height > 0){
+        el.classList.add("in");
+        return false;
+      }
+      return true;
+    });
+  }
+  window.addEventListener("scroll", check, {passive:true});
+  window.addEventListener("resize", check, {passive:true});
+  document.addEventListener("click", ()=>setTimeout(check, 60));
+  check();
+})();
+const VAT = 0.24;
+function fmtkr(n){ return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,".") + " kr."; }
+function recalc(){
+  const rate = parseFloat(document.getElementById("cType").value);
+  const size = parseFloat(document.getElementById("cSize").value) || 0;
+  const magn = document.getElementById("cMagn").checked;
+  const verk = document.getElementById("cVerk").checked;
+  const ein  = document.getElementById("cEin").checked;
+  const base = size * rate;
+  const magnAdd = magn ? base * 0.25 : 0;
+  const verkAdd = verk ? base * 0.15 : 0;
+  const sub = base + magnAdd + verkAdd;
+  const set = (id,v)=>document.getElementById(id).textContent = size>0 ? fmtkr(v) : "—";
+  set("crBase", base);
+  document.getElementById("crMagnRow").hidden = !magn;
+  document.getElementById("crVerkRow").hidden = !verk;
+  if(magn) set("crMagn", magnAdd);
+  if(verk) set("crVerk", verkAdd);
+  set("crSub", sub);
+  set("crVat", sub * VAT);
+  set("crTotal", sub * (1 + VAT));
+  document.getElementById("einNote").hidden = !ein;
+}
+function calcToForm(){
+  const f = document.getElementById("quoteForm");
+  const resi = document.getElementById("cType").value === "1300";
+  const opts = [...f.elements["tegund"].options];
+  const want = resi ? ["Íbúðarhús","House"] : ["Atvinnuhúsnæði","Commercial"];
+  const hit = opts.find(o=>want.some(w=>o.text.indexOf(w)===0));
+  if(hit) f.elements["tegund"].value = hit.value || hit.text;
+  const size = document.getElementById("cSize").value;
+  if(size) f.elements["staerd"].value = size;
+  f.querySelectorAll('input[name="thjonusta"]').forEach(c=>{
+    if(["Rafhönnun","Lýsingarhönnun"].includes(c.value)) c.checked = true;
+    if(c.value==="Magnskrá") c.checked = document.getElementById("cMagn").checked;
+    if(c.value==="Verklýsing") c.checked = document.getElementById("cVerk").checked;
+  });
+  if(document.getElementById("cEin").checked){
+    const msg = f.elements["skilabod"];
+    const note = (lang==="is") ? "Einingarhús: já" : "Prefab house: yes";
+    if(msg.value.indexOf(note) === -1) msg.value = (msg.value ? msg.value + "\n" : "") + note;
+  }
+}
+recalc();
+if(location.protocol === "file:"){
+  document.querySelectorAll(".sys-video iframe").forEach(fr=>{
+    const m = fr.src.match(/embed\/([A-Za-z0-9_-]{6,})/);
+    if(!m) return;
+    const id = m[1], title = fr.title || "";
+    const a = document.createElement("a");
+    a.href = "https://www.youtube.com/watch?v=" + id;
+    a.target = "_blank"; a.rel = "noopener";
+    a.className = "yt-fallback";
+    a.innerHTML = '<img src="https://i.ytimg.com/vi/'+id+'/maxresdefault.jpg" alt="'+title+'" '+
+      'onerror="this.onerror=null;this.src=\'https://i.ytimg.com/vi/'+id+'/hqdefault.jpg\'">'+
+      '<span class="yt-play">▶</span><span class="yt-note">Horfa á YouTube ↗</span>';
+    fr.parentNode.replaceChild(a, fr);
+  });
+}
+function showSys(i, btn){
+  document.querySelectorAll(".sys-tab").forEach(b=>b.classList.remove("act"));
+  btn.classList.add("act");
+  document.querySelectorAll(".sys-panel").forEach((p,j)=>p.classList.toggle("act", j===i));
+}
+(function(){
+  const slides = Array.from(document.querySelectorAll(".hero-slide"));
+  let cur = 0;
+  const FADE = 3500, SHOW = 8000;
+  function activate(n){
+    slides[n].classList.add("on", n % 2 ? "kb-out" : "kb-in");
+  }
+  activate(0);
+  let timer = setInterval(()=>{
+    const prev = cur;
+    cur = (cur + 1) % slides.length;
+    activate(cur);
+    slides[prev].classList.remove("on");
+    setTimeout(()=>slides[prev].classList.remove("kb-in","kb-out"), FADE);
+  }, SHOW);
+  const v = document.getElementById("heroVideo");
+  v.addEventListener("canplay", ()=>{
+    v.style.opacity = "1";
+    clearInterval(timer);
+    setTimeout(()=>slides.forEach(s=>s.remove()), 2000);
+  });
+})();
+window.addEventListener("scroll",()=>{
+  document.getElementById("hdr").classList.toggle("scrolled",window.scrollY>60);
+  const offerVisible = ["offer","calc"].some(id=>{
+    const r=document.getElementById(id).getBoundingClientRect();
+    return r.top < window.innerHeight && r.bottom > 0;
+  });
+  document.getElementById("ctaFloat").classList.toggle("vis",
+    window.scrollY > window.innerHeight*0.85 && !offerVisible);
+});
+document.getElementById("yr").textContent = new Date().getFullYear();
+document.querySelectorAll("#navlinks a").forEach(a=>a.addEventListener("click",
+  ()=>document.getElementById("navlinks").classList.remove("open")));
+const RECIPIENT="arnar@tsyn.is";
+const FORM_ENDPOINT="https://formsubmit.co/ajax/"+RECIPIENT;
+async function sendQuote(e){
+  e.preventDefault();
+  const f=e.target;
+  const g=n=>(f.elements[n]&&f.elements[n].value)||"-";
+  const services=Array.from(f.querySelectorAll('input[name="thjonusta"]:checked')).map(c=>c.value).join(", ")||"-";
+  const L=(lang==="is");
+  const subject=(L?"Fyrirspurn um tilboð – ":"Quote request – ")+g("tegund");
+  const lines=[
+    (L?"Nafn":"Name")+": "+g("nafn"),
+    (L?"Netfang":"Email")+": "+g("netfang"),
+    (L?"Sími":"Phone")+": "+g("simi"),
+    (L?"Kennitala":"National ID")+": "+g("kennitala"),
+    "",
+    (L?"Tegund verkefnis":"Project type")+": "+g("tegund"),
+    (L?"Stærð (m²)":"Size (m²)")+": "+g("staerd"),
+    (L?"Fjöldi hæða":"Floors")+": "+g("haedir"),
+    (L?"Þjónusta":"Services")+": "+services,
+    (L?"Tímarammi":"Timeline")+": "+g("timarammi"),
+    (L?"Staða":"Status")+": "+g("stada"),
+    "",
+    (L?"Lýsing":"Description")+":",
+    g("skilabod")
+  ];
+  try{
+    const res=await fetch(FORM_ENDPOINT,{
+      method:"POST",
+      headers:{"Content-Type":"application/json",Accept:"application/json"},
+      body:JSON.stringify({
+        _subject:subject, _template:"table", _captcha:"false",
+        _honey:(f.elements["_honey"]&&f.elements["_honey"].value)||"",
+        "Nafn":g("nafn"), "Netfang":g("netfang"), "Sími":g("simi"),
+        "Kennitala":g("kennitala"), "Tegund verkefnis":g("tegund"),
+        "Stærð (m²)":g("staerd"), "Fjöldi hæða":g("haedir"),
+        "Þjónusta":services, "Tímarammi":g("timarammi"),
+        "Staða":g("stada"), "Lýsing":g("skilabod")
+      })
+    });
+    const data=await res.json().catch(()=>({}));
+    if(res.ok && String(data.success)==="true"){
+      f.reset();
+      document.getElementById("formOk").hidden=false;
+      document.getElementById("formFail").hidden=true;
+      return false;
+    }
+  }catch(err){}
+  document.getElementById("failMail").href =
+    "mailto:"+RECIPIENT+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(lines.join("\n"));
+  document.getElementById("formFail").hidden=false;
+  document.getElementById("formOk").hidden=true;
+  return false;
+}
+applyLang();
+</script>
+</body>
+</html>
